@@ -1,0 +1,36 @@
+{
+  "ridge": {
+    "matched_training_fields": [
+      "data",
+      "sample_indices",
+      "epochs_per_factor",
+      "lora_rank",
+      "alpha",
+      "lr",
+      "accumulation",
+      "max_length",
+      "loss",
+      "order"
+    ],
+    "finite_losses": true,
+    "expected_steps": 1564,
+    "weight_file_exists": true
+  },
+  "shrink": {
+    "matched_training_fields": [
+      "data",
+      "sample_indices",
+      "epochs_per_factor",
+      "lora_rank",
+      "alpha",
+      "lr",
+      "accumulation",
+      "max_length",
+      "loss",
+      "order"
+    ],
+    "finite_losses": true,
+    "expected_steps": 1564,
+    "weight_file_exists": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "tolerance": 1e-06,
+  "compared_values": 4286,
+  "max_absolute_float_difference": 0.0,
+  "ignored_fields": [
+    "elapsed_seconds",
+    "factor_seconds",
+    "peak_gpu_mib",
+    "seconds",
+    "stats_seconds"
+  ],
+  "errors": [],
+  "reference": "outputs\\calibration-shrinkage\\results\\reference_followup.json",
+  "reproduced": "outputs\\calibration-shrinkage\\results\\clean_environment_followup.json"
+}

@@ -1,0 +1,5318 @@
+{
+  "task": "initialization",
+  "smoke": false,
+  "revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+  "status": "completed",
+  "rows": [
+    {
+      "source": "alpaca_50k_seed0.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.06294360011816025,
+          "initial_factor_ratio": 0.5796264410018921,
+          "after_U_factor_ratio": 0.5806784629821777
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.06882009655237198,
+          "initial_factor_ratio": 0.6805997490882874,
+          "after_U_factor_ratio": 0.6809841990470886
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.28194794058799744,
+          "initial_factor_ratio": 0.05864410847425461,
+          "after_U_factor_ratio": 0.05978665500879288
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5603090524673462,
+          "initial_factor_ratio": 0.0026236206758767366,
+          "after_U_factor_ratio": 0.0027190654072910547
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.07228368520736694,
+          "initial_factor_ratio": 0.463309645652771,
+          "after_U_factor_ratio": 0.4634953439235687
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.08173239231109619,
+          "initial_factor_ratio": 0.7350898385047913,
+          "after_U_factor_ratio": 0.73567795753479
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.22331634163856506,
+          "initial_factor_ratio": 0.07022173702716827,
+          "after_U_factor_ratio": 0.07112295180559158
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.6690202951431274,
+          "initial_factor_ratio": 0.0011298066237941384,
+          "after_U_factor_ratio": 0.0012515932321548462
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.046621307730674744,
+          "initial_factor_ratio": 1.195275902748108,
+          "after_U_factor_ratio": 1.1954264640808105
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.05831867456436157,
+          "initial_factor_ratio": 1.433940052986145,
+          "after_U_factor_ratio": 1.4340261220932007
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.1466253399848938,
+          "initial_factor_ratio": 0.19428500533103943,
+          "after_U_factor_ratio": 0.1955590397119522
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7167618870735168,
+          "initial_factor_ratio": 0.001309027778916061,
+          "after_U_factor_ratio": 0.001488952897489071
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.05271928757429123,
+          "initial_factor_ratio": 1.377555012702942,
+          "after_U_factor_ratio": 1.3780909776687622
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.05288621783256531,
+          "initial_factor_ratio": 1.7767239809036255,
+          "after_U_factor_ratio": 1.7771859169006348
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.1340010166168213,
+          "initial_factor_ratio": 0.22590884566307068,
+          "after_U_factor_ratio": 0.22732402384281158
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.725188136100769,
+          "initial_factor_ratio": 0.0011784345842897892,
+          "after_U_factor_ratio": 0.0013544546673074365
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.04201674088835716,
+          "initial_factor_ratio": 1.6637741327285767,
+          "after_U_factor_ratio": 1.6644865274429321
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.0449456125497818,
+          "initial_factor_ratio": 2.018737554550171,
+          "after_U_factor_ratio": 2.018817186355591
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.1393413543701172,
+          "initial_factor_ratio": 0.26740285754203796,
+          "after_U_factor_ratio": 0.2693619430065155
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6361249089241028,
+          "initial_factor_ratio": 0.0017830493161454797,
+          "after_U_factor_ratio": 0.001998242689296603
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.049194131046533585,
+          "initial_factor_ratio": 1.6433688402175903,
+          "after_U_factor_ratio": 1.6442112922668457
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.05607607588171959,
+          "initial_factor_ratio": 2.059453248977661,
+          "after_U_factor_ratio": 2.0599582195281982
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.15335184335708618,
+          "initial_factor_ratio": 0.22683526575565338,
+          "after_U_factor_ratio": 0.22875547409057617
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.5914113521575928,
+          "initial_factor_ratio": 0.00260410038754344,
+          "after_U_factor_ratio": 0.002911022864282131
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.052512288093566895,
+          "initial_factor_ratio": 1.5124526023864746,
+          "after_U_factor_ratio": 1.5131397247314453
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.05376933887600899,
+          "initial_factor_ratio": 1.921065092086792,
+          "after_U_factor_ratio": 1.9216053485870361
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.15625326335430145,
+          "initial_factor_ratio": 0.2543357312679291,
+          "after_U_factor_ratio": 0.2565252184867859
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5175673365592957,
+          "initial_factor_ratio": 0.0033845375292003155,
+          "after_U_factor_ratio": 0.0036718391347676516
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.05080411583185196,
+          "initial_factor_ratio": 1.5977767705917358,
+          "after_U_factor_ratio": 1.5986279249191284
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.041919413954019547,
+          "initial_factor_ratio": 1.9722321033477783,
+          "after_U_factor_ratio": 1.9724762439727783
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.13559040427207947,
+          "initial_factor_ratio": 0.3060692846775055,
+          "after_U_factor_ratio": 0.30815601348876953
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.46492162346839905,
+          "initial_factor_ratio": 0.004541667643934488,
+          "after_U_factor_ratio": 0.004873428959399462
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.0658816546201706,
+          "initial_factor_ratio": 1.604126214981079,
+          "after_U_factor_ratio": 1.6054025888442993
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.05454843491315842,
+          "initial_factor_ratio": 1.8489998579025269,
+          "after_U_factor_ratio": 1.8495291471481323
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.1438203901052475,
+          "initial_factor_ratio": 0.33649834990501404,
+          "after_U_factor_ratio": 0.3386964201927185
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.44699782133102417,
+          "initial_factor_ratio": 0.006302311085164547,
+          "after_U_factor_ratio": 0.006688511464744806
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.07527632266283035,
+          "initial_factor_ratio": 1.466726541519165,
+          "after_U_factor_ratio": 1.469139575958252
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.058251477777957916,
+          "initial_factor_ratio": 1.7969399690628052,
+          "after_U_factor_ratio": 1.7976040840148926
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.1497904509305954,
+          "initial_factor_ratio": 0.37187865376472473,
+          "after_U_factor_ratio": 0.3746153712272644
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.38774436712265015,
+          "initial_factor_ratio": 0.010574648156762123,
+          "after_U_factor_ratio": 0.010969054885208607
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.09010516852140427,
+          "initial_factor_ratio": 1.3923900127410889,
+          "after_U_factor_ratio": 1.394640564918518
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.0736895427107811,
+          "initial_factor_ratio": 1.7475210428237915,
+          "after_U_factor_ratio": 1.748793601989746
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.16378159821033478,
+          "initial_factor_ratio": 0.3850368559360504,
+          "after_U_factor_ratio": 0.3882950246334076
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.39356955885887146,
+          "initial_factor_ratio": 0.012637072242796421,
+          "after_U_factor_ratio": 0.013140826486051083
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.08989913016557693,
+          "initial_factor_ratio": 1.25959050655365,
+          "after_U_factor_ratio": 1.262736439704895
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.06803426891565323,
+          "initial_factor_ratio": 1.4291621446609497,
+          "after_U_factor_ratio": 1.4307317733764648
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.1281300187110901,
+          "initial_factor_ratio": 0.41377073526382446,
+          "after_U_factor_ratio": 0.4162577688694
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.34874972701072693,
+          "initial_factor_ratio": 0.021071236580610275,
+          "after_U_factor_ratio": 0.021464267745614052
+        }
+      ]
+    },
+    {
+      "source": "alpaca_50k_seed0.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.06361787766218185,
+          "initial_factor_ratio": 0.4539148509502411,
+          "after_U_factor_ratio": 0.45456016063690186
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.08098110556602478,
+          "initial_factor_ratio": 0.5376497507095337,
+          "after_U_factor_ratio": 0.5381627678871155
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.2872079014778137,
+          "initial_factor_ratio": 0.04397043585777283,
+          "after_U_factor_ratio": 0.04489061236381531
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5787292122840881,
+          "initial_factor_ratio": 0.001995039638131857,
+          "after_U_factor_ratio": 0.002060258761048317
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.07808467000722885,
+          "initial_factor_ratio": 0.36281147599220276,
+          "after_U_factor_ratio": 0.36313900351524353
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.08923935145139694,
+          "initial_factor_ratio": 0.5653420090675354,
+          "after_U_factor_ratio": 0.5659228563308716
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.23022222518920898,
+          "initial_factor_ratio": 0.05016222596168518,
+          "after_U_factor_ratio": 0.05087148770689964
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.6796701550483704,
+          "initial_factor_ratio": 0.0009605949744582176,
+          "after_U_factor_ratio": 0.0010655899532139301
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.06485949456691742,
+          "initial_factor_ratio": 0.7547503113746643,
+          "after_U_factor_ratio": 0.7549055814743042
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.06899961829185486,
+          "initial_factor_ratio": 0.902558445930481,
+          "after_U_factor_ratio": 0.9027542471885681
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.18554992973804474,
+          "initial_factor_ratio": 0.10554783046245575,
+          "after_U_factor_ratio": 0.1064673662185669
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7508295774459839,
+          "initial_factor_ratio": 0.0010216344380751252,
+          "after_U_factor_ratio": 0.0011573818046599627
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.06380574405193329,
+          "initial_factor_ratio": 0.8564121127128601,
+          "after_U_factor_ratio": 0.8565261960029602
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.07167912274599075,
+          "initial_factor_ratio": 1.0972251892089844,
+          "after_U_factor_ratio": 1.0976250171661377
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.18999026715755463,
+          "initial_factor_ratio": 0.11440885812044144,
+          "after_U_factor_ratio": 0.11565113067626953
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7471641302108765,
+          "initial_factor_ratio": 0.0008896786603145301,
+          "after_U_factor_ratio": 0.0010274979285895824
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.05325964838266373,
+          "initial_factor_ratio": 1.0931906700134277,
+          "after_U_factor_ratio": 1.0934233665466309
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.05981599912047386,
+          "initial_factor_ratio": 1.3478410243988037,
+          "after_U_factor_ratio": 1.348016619682312
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.17477929592132568,
+          "initial_factor_ratio": 0.14959190785884857,
+          "after_U_factor_ratio": 0.15093804895877838
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6724804639816284,
+          "initial_factor_ratio": 0.0013588689034804702,
+          "after_U_factor_ratio": 0.0015338438097387552
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.05318336561322212,
+          "initial_factor_ratio": 1.1249221563339233,
+          "after_U_factor_ratio": 1.1254394054412842
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.06555332243442535,
+          "initial_factor_ratio": 1.4166738986968994,
+          "after_U_factor_ratio": 1.41696035861969
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.1815188080072403,
+          "initial_factor_ratio": 0.13460367918014526,
+          "after_U_factor_ratio": 0.13603883981704712
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6185073852539062,
+          "initial_factor_ratio": 0.0019642245024442673,
+          "after_U_factor_ratio": 0.0021955217234790325
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.06454924494028091,
+          "initial_factor_ratio": 1.070536732673645,
+          "after_U_factor_ratio": 1.071293830871582
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06492061167955399,
+          "initial_factor_ratio": 1.3730640411376953,
+          "after_U_factor_ratio": 1.3734138011932373
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.19236864149570465,
+          "initial_factor_ratio": 0.15855756402015686,
+          "after_U_factor_ratio": 0.16060732305049896
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5516427159309387,
+          "initial_factor_ratio": 0.002518274122849107,
+          "after_U_factor_ratio": 0.002744011115282774
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.05745815485715866,
+          "initial_factor_ratio": 1.1378064155578613,
+          "after_U_factor_ratio": 1.138450264930725
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.05496887490153313,
+          "initial_factor_ratio": 1.4287643432617188,
+          "after_U_factor_ratio": 1.4290637969970703
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.15254276990890503,
+          "initial_factor_ratio": 0.2002420723438263,
+          "after_U_factor_ratio": 0.20169547200202942
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.49899905920028687,
+          "initial_factor_ratio": 0.003450309857726097,
+          "after_U_factor_ratio": 0.0037224076222628355
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.06832930445671082,
+          "initial_factor_ratio": 1.1642838716506958,
+          "after_U_factor_ratio": 1.165377140045166
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.07226154208183289,
+          "initial_factor_ratio": 1.3714195489883423,
+          "after_U_factor_ratio": 1.3718819618225098
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.17119023203849792,
+          "initial_factor_ratio": 0.22786644101142883,
+          "after_U_factor_ratio": 0.23004846274852753
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.45545706152915955,
+          "initial_factor_ratio": 0.004821920767426491,
+          "after_U_factor_ratio": 0.005120414774864912
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.07862260937690735,
+          "initial_factor_ratio": 1.0864167213439941,
+          "after_U_factor_ratio": 1.0884366035461426
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.06636078655719757,
+          "initial_factor_ratio": 1.3623042106628418,
+          "after_U_factor_ratio": 1.362688422203064
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.15917575359344482,
+          "initial_factor_ratio": 0.2659291923046112,
+          "after_U_factor_ratio": 0.26815688610076904
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.40498465299606323,
+          "initial_factor_ratio": 0.008088437840342522,
+          "after_U_factor_ratio": 0.00841701403260231
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.08822188526391983,
+          "initial_factor_ratio": 1.0736054182052612,
+          "after_U_factor_ratio": 1.075466275215149
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.08157800883054733,
+          "initial_factor_ratio": 1.3612778186798096,
+          "after_U_factor_ratio": 1.3628571033477783
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.17054550349712372,
+          "initial_factor_ratio": 0.2844829857349396,
+          "after_U_factor_ratio": 0.2871650755405426
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.3988393247127533,
+          "initial_factor_ratio": 0.009545569308102131,
+          "after_U_factor_ratio": 0.009966770187020302
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.08166644722223282,
+          "initial_factor_ratio": 0.9571366906166077,
+          "after_U_factor_ratio": 0.958971381187439
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07917533814907074,
+          "initial_factor_ratio": 1.1119271516799927,
+          "after_U_factor_ratio": 1.1139342784881592
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.14756809175014496,
+          "initial_factor_ratio": 0.3143440783023834,
+          "after_U_factor_ratio": 0.31682658195495605
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.3492281436920166,
+          "initial_factor_ratio": 0.017096204683184624,
+          "after_U_factor_ratio": 0.017408112064003944
+        }
+      ]
+    },
+    {
+      "source": "alpaca_50k_seed1.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.060253165662288666,
+          "initial_factor_ratio": 0.5855688452720642,
+          "after_U_factor_ratio": 0.586341917514801
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.07594020664691925,
+          "initial_factor_ratio": 0.6888159513473511,
+          "after_U_factor_ratio": 0.6892219185829163
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.2817384898662567,
+          "initial_factor_ratio": 0.05904453247785568,
+          "after_U_factor_ratio": 0.06020091474056244
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5451062321662903,
+          "initial_factor_ratio": 0.0026272027753293514,
+          "after_U_factor_ratio": 0.002718717325478792
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.073725126683712,
+          "initial_factor_ratio": 0.46704626083374023,
+          "after_U_factor_ratio": 0.46737727522850037
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.07978790253400803,
+          "initial_factor_ratio": 0.7401573061943054,
+          "after_U_factor_ratio": 0.7406650185585022
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.2273520976305008,
+          "initial_factor_ratio": 0.0699969083070755,
+          "after_U_factor_ratio": 0.07090561091899872
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.7011327147483826,
+          "initial_factor_ratio": 0.0011223374167457223,
+          "after_U_factor_ratio": 0.0012471599038690329
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.05133993923664093,
+          "initial_factor_ratio": 1.200888991355896,
+          "after_U_factor_ratio": 1.2011899948120117
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.0606364868581295,
+          "initial_factor_ratio": 1.4416881799697876,
+          "after_U_factor_ratio": 1.4421982765197754
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.1560651957988739,
+          "initial_factor_ratio": 0.19418589770793915,
+          "after_U_factor_ratio": 0.19565142691135406
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7167214751243591,
+          "initial_factor_ratio": 0.0012706569395959377,
+          "after_U_factor_ratio": 0.0014437194913625717
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.04667035490274429,
+          "initial_factor_ratio": 1.3881173133850098,
+          "after_U_factor_ratio": 1.3884756565093994
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.05625361576676369,
+          "initial_factor_ratio": 1.7885093688964844,
+          "after_U_factor_ratio": 1.7886464595794678
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.1420973241329193,
+          "initial_factor_ratio": 0.2265482395887375,
+          "after_U_factor_ratio": 0.22808216512203217
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7022508978843689,
+          "initial_factor_ratio": 0.001144117210060358,
+          "after_U_factor_ratio": 0.0013097260380163789
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.04189876466989517,
+          "initial_factor_ratio": 1.671290636062622,
+          "after_U_factor_ratio": 1.6718275547027588
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.04457146301865578,
+          "initial_factor_ratio": 2.0336763858795166,
+          "after_U_factor_ratio": 2.0341148376464844
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.147397980093956,
+          "initial_factor_ratio": 0.26887327432632446,
+          "after_U_factor_ratio": 0.2709125280380249
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6506281495094299,
+          "initial_factor_ratio": 0.0017276802100241184,
+          "after_U_factor_ratio": 0.0019414934795349836
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.04672536626458168,
+          "initial_factor_ratio": 1.653098702430725,
+          "after_U_factor_ratio": 1.6538963317871094
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.0508260540664196,
+          "initial_factor_ratio": 2.0746564865112305,
+          "after_U_factor_ratio": 2.075070381164551
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.16223059594631195,
+          "initial_factor_ratio": 0.22794786095619202,
+          "after_U_factor_ratio": 0.23012731969356537
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.5969191789627075,
+          "initial_factor_ratio": 0.0025870248209685087,
+          "after_U_factor_ratio": 0.002895157551392913
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.055180490016937256,
+          "initial_factor_ratio": 1.5156978368759155,
+          "after_U_factor_ratio": 1.5165138244628906
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.05843972787261009,
+          "initial_factor_ratio": 1.9290670156478882,
+          "after_U_factor_ratio": 1.9295008182525635
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.15984506905078888,
+          "initial_factor_ratio": 0.2541294991970062,
+          "after_U_factor_ratio": 0.2563896179199219
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5048853754997253,
+          "initial_factor_ratio": 0.0033311781007796526,
+          "after_U_factor_ratio": 0.0036098139826208353
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.05401517078280449,
+          "initial_factor_ratio": 1.600590467453003,
+          "after_U_factor_ratio": 1.601729393005371
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.04675338789820671,
+          "initial_factor_ratio": 1.9892195463180542,
+          "after_U_factor_ratio": 1.9896091222763062
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.130414679646492,
+          "initial_factor_ratio": 0.30460870265960693,
+          "after_U_factor_ratio": 0.30630919337272644
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.4844251573085785,
+          "initial_factor_ratio": 0.004505740944296122,
+          "after_U_factor_ratio": 0.004866322036832571
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.05792328342795372,
+          "initial_factor_ratio": 1.6077430248260498,
+          "after_U_factor_ratio": 1.6088824272155762
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.051580287516117096,
+          "initial_factor_ratio": 1.8623270988464355,
+          "after_U_factor_ratio": 1.8627598285675049
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.1588514745235443,
+          "initial_factor_ratio": 0.3365527391433716,
+          "after_U_factor_ratio": 0.3392135202884674
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.42981716990470886,
+          "initial_factor_ratio": 0.006531998049467802,
+          "after_U_factor_ratio": 0.006884635426104069
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.07850479334592819,
+          "initial_factor_ratio": 1.4721430540084839,
+          "after_U_factor_ratio": 1.474928379058838
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.05686712637543678,
+          "initial_factor_ratio": 1.8070958852767944,
+          "after_U_factor_ratio": 1.8078113794326782
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.14994175732135773,
+          "initial_factor_ratio": 0.3716907203197479,
+          "after_U_factor_ratio": 0.37463638186454773
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.38508644700050354,
+          "initial_factor_ratio": 0.011217061430215836,
+          "after_U_factor_ratio": 0.011642537079751492
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.08754108101129532,
+          "initial_factor_ratio": 1.4018465280532837,
+          "after_U_factor_ratio": 1.4040393829345703
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.06811324506998062,
+          "initial_factor_ratio": 1.7670375108718872,
+          "after_U_factor_ratio": 1.7683112621307373
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.1580546647310257,
+          "initial_factor_ratio": 0.3862791359424591,
+          "after_U_factor_ratio": 0.3894651532173157
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.3900245428085327,
+          "initial_factor_ratio": 0.012559439986944199,
+          "after_U_factor_ratio": 0.013055101968348026
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.08696165680885315,
+          "initial_factor_ratio": 1.2678378820419312,
+          "after_U_factor_ratio": 1.2701529264450073
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07059509307146072,
+          "initial_factor_ratio": 1.4468008279800415,
+          "after_U_factor_ratio": 1.4483082294464111
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.14352941513061523,
+          "initial_factor_ratio": 0.4154820144176483,
+          "after_U_factor_ratio": 0.4186297059059143
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.3504168689250946,
+          "initial_factor_ratio": 0.022035719826817513,
+          "after_U_factor_ratio": 0.02238422818481922
+        }
+      ]
+    },
+    {
+      "source": "alpaca_50k_seed1.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.06253126263618469,
+          "initial_factor_ratio": 0.45851147174835205,
+          "after_U_factor_ratio": 0.4590839147567749
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.07766672223806381,
+          "initial_factor_ratio": 0.543647289276123,
+          "after_U_factor_ratio": 0.5440418124198914
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.3038845658302307,
+          "initial_factor_ratio": 0.04425777122378349,
+          "after_U_factor_ratio": 0.04526108503341675
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5783733129501343,
+          "initial_factor_ratio": 0.001999971456825733,
+          "after_U_factor_ratio": 0.002072924980893731
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.07498811930418015,
+          "initial_factor_ratio": 0.3655611276626587,
+          "after_U_factor_ratio": 0.36587077379226685
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.0907822772860527,
+          "initial_factor_ratio": 0.568979799747467,
+          "after_U_factor_ratio": 0.5695812702178955
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.2609800696372986,
+          "initial_factor_ratio": 0.04997282475233078,
+          "after_U_factor_ratio": 0.05085411295294762
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.7116133570671082,
+          "initial_factor_ratio": 0.0009537771111354232,
+          "after_U_factor_ratio": 0.0010650779586285353
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.06544963270425797,
+          "initial_factor_ratio": 0.7572785019874573,
+          "after_U_factor_ratio": 0.7574849128723145
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.0678611770272255,
+          "initial_factor_ratio": 0.9063407182693481,
+          "after_U_factor_ratio": 0.9059411287307739
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.18884631991386414,
+          "initial_factor_ratio": 0.10508532077074051,
+          "after_U_factor_ratio": 0.1060841754078865
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7546839118003845,
+          "initial_factor_ratio": 0.0009879618883132935,
+          "after_U_factor_ratio": 0.0011277104495093226
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.062160663306713104,
+          "initial_factor_ratio": 0.8592903017997742,
+          "after_U_factor_ratio": 0.8594833016395569
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.06726734340190887,
+          "initial_factor_ratio": 1.1009389162063599,
+          "after_U_factor_ratio": 1.1010816097259521
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.1819506734609604,
+          "initial_factor_ratio": 0.11408284306526184,
+          "after_U_factor_ratio": 0.11521752178668976
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7570562362670898,
+          "initial_factor_ratio": 0.0008617039420641959,
+          "after_U_factor_ratio": 0.0009993278654292226
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.05013608559966087,
+          "initial_factor_ratio": 1.0964784622192383,
+          "after_U_factor_ratio": 1.0969598293304443
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.05987114831805229,
+          "initial_factor_ratio": 1.3561017513275146,
+          "after_U_factor_ratio": 1.3561145067214966
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.17052622139453888,
+          "initial_factor_ratio": 0.15005803108215332,
+          "after_U_factor_ratio": 0.15135160088539124
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6619263887405396,
+          "initial_factor_ratio": 0.0013152273604646325,
+          "after_U_factor_ratio": 0.0014862872194498777
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.056157536804676056,
+          "initial_factor_ratio": 1.1290137767791748,
+          "after_U_factor_ratio": 1.1295841932296753
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.0636301338672638,
+          "initial_factor_ratio": 1.4249138832092285,
+          "after_U_factor_ratio": 1.4249937534332275
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.19788633286952972,
+          "initial_factor_ratio": 0.13482517004013062,
+          "after_U_factor_ratio": 0.1365150511264801
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6103838682174683,
+          "initial_factor_ratio": 0.0019491412676870823,
+          "after_U_factor_ratio": 0.002182618249207735
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.05944657698273659,
+          "initial_factor_ratio": 1.071229338645935,
+          "after_U_factor_ratio": 1.071751594543457
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06495098769664764,
+          "initial_factor_ratio": 1.3759876489639282,
+          "after_U_factor_ratio": 1.3767268657684326
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.18147426843643188,
+          "initial_factor_ratio": 0.15790832042694092,
+          "after_U_factor_ratio": 0.159643292427063
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5406826138496399,
+          "initial_factor_ratio": 0.002480000490322709,
+          "after_U_factor_ratio": 0.002696292707696557
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.057685039937496185,
+          "initial_factor_ratio": 1.1385986804962158,
+          "after_U_factor_ratio": 1.139153003692627
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.053656093776226044,
+          "initial_factor_ratio": 1.4384833574295044,
+          "after_U_factor_ratio": 1.4386581182479858
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.15671899914741516,
+          "initial_factor_ratio": 0.19851985573768616,
+          "after_U_factor_ratio": 0.2000274956226349
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5057204961776733,
+          "initial_factor_ratio": 0.0034147235564887524,
+          "after_U_factor_ratio": 0.0036861859261989594
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.06745636463165283,
+          "initial_factor_ratio": 1.166695237159729,
+          "after_U_factor_ratio": 1.1678376197814941
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.06675252318382263,
+          "initial_factor_ratio": 1.3798210620880127,
+          "after_U_factor_ratio": 1.3803062438964844
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.17260760068893433,
+          "initial_factor_ratio": 0.22730311751365662,
+          "after_U_factor_ratio": 0.22944234311580658
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4569750130176544,
+          "initial_factor_ratio": 0.004992055241018534,
+          "after_U_factor_ratio": 0.005307264160364866
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.07798023521900177,
+          "initial_factor_ratio": 1.0908769369125366,
+          "after_U_factor_ratio": 1.0932385921478271
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.06626452505588531,
+          "initial_factor_ratio": 1.368980884552002,
+          "after_U_factor_ratio": 1.3690096139907837
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.16786378622055054,
+          "initial_factor_ratio": 0.26541203260421753,
+          "after_U_factor_ratio": 0.2678794860839844
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.3976784348487854,
+          "initial_factor_ratio": 0.008585893549025059,
+          "after_U_factor_ratio": 0.008932082913815975
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.08758486062288284,
+          "initial_factor_ratio": 1.0812301635742188,
+          "after_U_factor_ratio": 1.0834194421768188
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.08166080713272095,
+          "initial_factor_ratio": 1.3749393224716187,
+          "after_U_factor_ratio": 1.3765207529067993
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.17719455063343048,
+          "initial_factor_ratio": 0.2850550413131714,
+          "after_U_factor_ratio": 0.28802290558815
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4012901484966278,
+          "initial_factor_ratio": 0.009418752044439316,
+          "after_U_factor_ratio": 0.00982317328453064
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.08032415807247162,
+          "initial_factor_ratio": 0.9633124470710754,
+          "after_U_factor_ratio": 0.965581476688385
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.08446738868951797,
+          "initial_factor_ratio": 1.12466561794281,
+          "after_U_factor_ratio": 1.1263046264648438
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.14768512547016144,
+          "initial_factor_ratio": 0.31528064608573914,
+          "after_U_factor_ratio": 0.31772351264953613
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.346451997756958,
+          "initial_factor_ratio": 0.01789993979036808,
+          "after_U_factor_ratio": 0.018236594274640083
+        }
+      ]
+    },
+    {
+      "source": "alpaca_50k_seed2_retry_20261121_135148.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.05914108455181122,
+          "initial_factor_ratio": 0.581506609916687,
+          "after_U_factor_ratio": 0.5822729468345642
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.0721270814538002,
+          "initial_factor_ratio": 0.6818538308143616,
+          "after_U_factor_ratio": 0.6821860671043396
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.2603844702243805,
+          "initial_factor_ratio": 0.058669183403253555,
+          "after_U_factor_ratio": 0.05970015749335289
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5497353672981262,
+          "initial_factor_ratio": 0.0026157740503549576,
+          "after_U_factor_ratio": 0.0027088848873972893
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.08335307240486145,
+          "initial_factor_ratio": 0.46439990401268005,
+          "after_U_factor_ratio": 0.46488115191459656
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.08411303162574768,
+          "initial_factor_ratio": 0.7334653735160828,
+          "after_U_factor_ratio": 0.7342845797538757
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.22148378193378448,
+          "initial_factor_ratio": 0.0699554979801178,
+          "after_U_factor_ratio": 0.07081134617328644
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.7083598375320435,
+          "initial_factor_ratio": 0.0011191004887223244,
+          "after_U_factor_ratio": 0.0012447638437151909
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.05263959616422653,
+          "initial_factor_ratio": 1.1938725709915161,
+          "after_U_factor_ratio": 1.19410240650177
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.055869027972221375,
+          "initial_factor_ratio": 1.429388403892517,
+          "after_U_factor_ratio": 1.4298162460327148
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.1525261104106903,
+          "initial_factor_ratio": 0.19333036243915558,
+          "after_U_factor_ratio": 0.19473303854465485
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.6932503581047058,
+          "initial_factor_ratio": 0.0012676510959863663,
+          "after_U_factor_ratio": 0.0014329032273963094
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.0492064394056797,
+          "initial_factor_ratio": 1.3807860612869263,
+          "after_U_factor_ratio": 1.3813546895980835
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.054724812507629395,
+          "initial_factor_ratio": 1.776187777519226,
+          "after_U_factor_ratio": 1.7767724990844727
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.13876910507678986,
+          "initial_factor_ratio": 0.22566328942775726,
+          "after_U_factor_ratio": 0.2272351086139679
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7276867032051086,
+          "initial_factor_ratio": 0.001173178432509303,
+          "after_U_factor_ratio": 0.0013463369105011225
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.04242285341024399,
+          "initial_factor_ratio": 1.6643407344818115,
+          "after_U_factor_ratio": 1.6647021770477295
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.04619506746530533,
+          "initial_factor_ratio": 2.019275188446045,
+          "after_U_factor_ratio": 2.019442081451416
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.13949142396450043,
+          "initial_factor_ratio": 0.2677688002586365,
+          "after_U_factor_ratio": 0.2697552442550659
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6426843404769897,
+          "initial_factor_ratio": 0.0017322995699942112,
+          "after_U_factor_ratio": 0.0019381917081773281
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.04294678196310997,
+          "initial_factor_ratio": 1.6483983993530273,
+          "after_U_factor_ratio": 1.6488618850708008
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.05477455258369446,
+          "initial_factor_ratio": 2.0641820430755615,
+          "after_U_factor_ratio": 2.0646114349365234
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.15598279237747192,
+          "initial_factor_ratio": 0.2262539267539978,
+          "after_U_factor_ratio": 0.22830334305763245
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.5990472435951233,
+          "initial_factor_ratio": 0.0025566471740603447,
+          "after_U_factor_ratio": 0.002860228531062603
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.05168015509843826,
+          "initial_factor_ratio": 1.5167447328567505,
+          "after_U_factor_ratio": 1.5174305438995361
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.05354686453938484,
+          "initial_factor_ratio": 1.9280458688735962,
+          "after_U_factor_ratio": 1.928451418876648
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.16342151165008545,
+          "initial_factor_ratio": 0.2533683478832245,
+          "after_U_factor_ratio": 0.25578173995018005
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5157631635665894,
+          "initial_factor_ratio": 0.003379315137863159,
+          "after_U_factor_ratio": 0.003655022708699107
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.05428148806095123,
+          "initial_factor_ratio": 1.6038486957550049,
+          "after_U_factor_ratio": 1.605046033859253
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.04503735899925232,
+          "initial_factor_ratio": 1.982445240020752,
+          "after_U_factor_ratio": 1.9829840660095215
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.13195285201072693,
+          "initial_factor_ratio": 0.3053380250930786,
+          "after_U_factor_ratio": 0.307077020406723
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.4831424057483673,
+          "initial_factor_ratio": 0.004564301110804081,
+          "after_U_factor_ratio": 0.00491322111338377
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.06389915198087692,
+          "initial_factor_ratio": 1.6053169965744019,
+          "after_U_factor_ratio": 1.6068155765533447
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.055025890469551086,
+          "initial_factor_ratio": 1.8515170812606812,
+          "after_U_factor_ratio": 1.851840853691101
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.15146927535533905,
+          "initial_factor_ratio": 0.33717381954193115,
+          "after_U_factor_ratio": 0.3394697904586792
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4212345778942108,
+          "initial_factor_ratio": 0.006703624036163092,
+          "after_U_factor_ratio": 0.0070554898120462894
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.07242125272750854,
+          "initial_factor_ratio": 1.466092586517334,
+          "after_U_factor_ratio": 1.468584418296814
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.05808739364147186,
+          "initial_factor_ratio": 1.7939451932907104,
+          "after_U_factor_ratio": 1.7944447994232178
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.14349700510501862,
+          "initial_factor_ratio": 0.37270233035087585,
+          "after_U_factor_ratio": 0.3753663897514343
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.36925435066223145,
+          "initial_factor_ratio": 0.010979381389915943,
+          "after_U_factor_ratio": 0.01134805753827095
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.08959100395441055,
+          "initial_factor_ratio": 1.3949757814407349,
+          "after_U_factor_ratio": 1.3972102403640747
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.0652138963341713,
+          "initial_factor_ratio": 1.7489326000213623,
+          "after_U_factor_ratio": 1.7498464584350586
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.16063809394836426,
+          "initial_factor_ratio": 0.38535717129707336,
+          "after_U_factor_ratio": 0.3888724744319916
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.3820188641548157,
+          "initial_factor_ratio": 0.013019350357353687,
+          "after_U_factor_ratio": 0.013517131097614765
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.0844665914773941,
+          "initial_factor_ratio": 1.2645490169525146,
+          "after_U_factor_ratio": 1.2674418687820435
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07845942676067352,
+          "initial_factor_ratio": 1.428950309753418,
+          "after_U_factor_ratio": 1.4309463500976562
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.13281598687171936,
+          "initial_factor_ratio": 0.41254347562789917,
+          "after_U_factor_ratio": 0.41513383388519287
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.34543442726135254,
+          "initial_factor_ratio": 0.021653076633810997,
+          "after_U_factor_ratio": 0.0220698993653059
+        }
+      ]
+    },
+    {
+      "source": "alpaca_50k_seed2_retry_20261121_135148.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.06961940228939056,
+          "initial_factor_ratio": 0.4557015299797058,
+          "after_U_factor_ratio": 0.45647910237312317
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.07460171729326248,
+          "initial_factor_ratio": 0.5393105745315552,
+          "after_U_factor_ratio": 0.5397816896438599
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.30245450139045715,
+          "initial_factor_ratio": 0.04395998641848564,
+          "after_U_factor_ratio": 0.04501182213425636
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5718587040901184,
+          "initial_factor_ratio": 0.0019913394935429096,
+          "after_U_factor_ratio": 0.0020603176672011614
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.07411547750234604,
+          "initial_factor_ratio": 0.3636532723903656,
+          "after_U_factor_ratio": 0.3640252649784088
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.09328074008226395,
+          "initial_factor_ratio": 0.5647209286689758,
+          "after_U_factor_ratio": 0.5653600692749023
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.25849342346191406,
+          "initial_factor_ratio": 0.04996876418590546,
+          "after_U_factor_ratio": 0.05077888444066048
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.6947811245918274,
+          "initial_factor_ratio": 0.0009476711275056005,
+          "after_U_factor_ratio": 0.0010568404104560614
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.06812980026006699,
+          "initial_factor_ratio": 0.7522666454315186,
+          "after_U_factor_ratio": 0.7525631785392761
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.067986860871315,
+          "initial_factor_ratio": 0.8986279964447021,
+          "after_U_factor_ratio": 0.8988792896270752
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.18832926452159882,
+          "initial_factor_ratio": 0.10473844408988953,
+          "after_U_factor_ratio": 0.10566343367099762
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7584510445594788,
+          "initial_factor_ratio": 0.000982535071671009,
+          "after_U_factor_ratio": 0.0011134289670735598
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.06644805520772934,
+          "initial_factor_ratio": 0.8549015522003174,
+          "after_U_factor_ratio": 0.8550499677658081
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.069850392639637,
+          "initial_factor_ratio": 1.0933949947357178,
+          "after_U_factor_ratio": 1.09368896484375
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.184941828250885,
+          "initial_factor_ratio": 0.11365646868944168,
+          "after_U_factor_ratio": 0.11478972434997559
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7346273064613342,
+          "initial_factor_ratio": 0.0008851701859384775,
+          "after_U_factor_ratio": 0.0010190792381763458
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.05284401401877403,
+          "initial_factor_ratio": 1.0907659530639648,
+          "after_U_factor_ratio": 1.0909086465835571
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.060671668499708176,
+          "initial_factor_ratio": 1.3458303213119507,
+          "after_U_factor_ratio": 1.3457214832305908
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.17062968015670776,
+          "initial_factor_ratio": 0.14934635162353516,
+          "after_U_factor_ratio": 0.15055781602859497
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6590611338615417,
+          "initial_factor_ratio": 0.001319388160482049,
+          "after_U_factor_ratio": 0.0014848088612779975
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.053018614649772644,
+          "initial_factor_ratio": 1.1248376369476318,
+          "after_U_factor_ratio": 1.1253480911254883
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.06729574501514435,
+          "initial_factor_ratio": 1.4164866209030151,
+          "after_U_factor_ratio": 1.4169845581054688
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.1963033527135849,
+          "initial_factor_ratio": 0.1336747407913208,
+          "after_U_factor_ratio": 0.13535352051258087
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6245522499084473,
+          "initial_factor_ratio": 0.0019342649029567838,
+          "after_U_factor_ratio": 0.002178947674110532
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.05637674406170845,
+          "initial_factor_ratio": 1.0706311464309692,
+          "after_U_factor_ratio": 1.071104884147644
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06619774550199509,
+          "initial_factor_ratio": 1.3748141527175903,
+          "after_U_factor_ratio": 1.375459909439087
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.17687362432479858,
+          "initial_factor_ratio": 0.1572285294532776,
+          "after_U_factor_ratio": 0.15897472202777863
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5631537437438965,
+          "initial_factor_ratio": 0.0025151113513857126,
+          "after_U_factor_ratio": 0.0027414888609200716
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.05934932455420494,
+          "initial_factor_ratio": 1.1402029991149902,
+          "after_U_factor_ratio": 1.1409189701080322
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.055483996868133545,
+          "initial_factor_ratio": 1.4337780475616455,
+          "after_U_factor_ratio": 1.434091567993164
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.1563386768102646,
+          "initial_factor_ratio": 0.1991644650697708,
+          "after_U_factor_ratio": 0.2006443589925766
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5151233673095703,
+          "initial_factor_ratio": 0.003464706474915147,
+          "after_U_factor_ratio": 0.0037466986104846
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.06379296630620956,
+          "initial_factor_ratio": 1.1648918390274048,
+          "after_U_factor_ratio": 1.1658656597137451
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.06830593198537827,
+          "initial_factor_ratio": 1.3718678951263428,
+          "after_U_factor_ratio": 1.3722455501556396
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.17304199934005737,
+          "initial_factor_ratio": 0.22808930277824402,
+          "after_U_factor_ratio": 0.23018164932727814
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4498555064201355,
+          "initial_factor_ratio": 0.005140865221619606,
+          "after_U_factor_ratio": 0.005446781404316425
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.07874476909637451,
+          "initial_factor_ratio": 1.086108922958374,
+          "after_U_factor_ratio": 1.0880956649780273
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.07040377706289291,
+          "initial_factor_ratio": 1.3594226837158203,
+          "after_U_factor_ratio": 1.3600865602493286
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.16614142060279846,
+          "initial_factor_ratio": 0.2662273347377777,
+          "after_U_factor_ratio": 0.26862964034080505
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.39926233887672424,
+          "initial_factor_ratio": 0.008419934660196304,
+          "after_U_factor_ratio": 0.008741853758692741
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.0913226306438446,
+          "initial_factor_ratio": 1.0751999616622925,
+          "after_U_factor_ratio": 1.0769312381744385
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.07957664132118225,
+          "initial_factor_ratio": 1.3622699975967407,
+          "after_U_factor_ratio": 1.363411784172058
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.16658402979373932,
+          "initial_factor_ratio": 0.2842966318130493,
+          "after_U_factor_ratio": 0.28712624311447144
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4016380310058594,
+          "initial_factor_ratio": 0.009815478697419167,
+          "after_U_factor_ratio": 0.010248568840324879
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.08622804284095764,
+          "initial_factor_ratio": 0.9597368240356445,
+          "after_U_factor_ratio": 0.9619554281234741
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.079829141497612,
+          "initial_factor_ratio": 1.1101731061935425,
+          "after_U_factor_ratio": 1.111772894859314
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.14430463314056396,
+          "initial_factor_ratio": 0.31275057792663574,
+          "after_U_factor_ratio": 0.31499019265174866
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.36616459488868713,
+          "initial_factor_ratio": 0.017556197941303253,
+          "after_U_factor_ratio": 0.017924854531884193
+        }
+      ]
+    },
+    {
+      "source": "factorial_50k_seed0.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.08164078742265701,
+          "initial_factor_ratio": 0.43507707118988037,
+          "after_U_factor_ratio": 0.4356690049171448
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.08996875584125519,
+          "initial_factor_ratio": 0.5252184867858887,
+          "after_U_factor_ratio": 0.5256679058074951
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.3307017683982849,
+          "initial_factor_ratio": 0.043147973716259,
+          "after_U_factor_ratio": 0.04408475011587143
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6450911164283752,
+          "initial_factor_ratio": 0.0019463927019387484,
+          "after_U_factor_ratio": 0.002006103517487645
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.09693868458271027,
+          "initial_factor_ratio": 0.3341831564903259,
+          "after_U_factor_ratio": 0.3343201279640198
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.10787630081176758,
+          "initial_factor_ratio": 0.5431042909622192,
+          "after_U_factor_ratio": 0.5434422492980957
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.28841477632522583,
+          "initial_factor_ratio": 0.05019673332571983,
+          "after_U_factor_ratio": 0.05093047395348549
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.8226144313812256,
+          "initial_factor_ratio": 0.0007461730274371803,
+          "after_U_factor_ratio": 0.0008199262665584683
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.08499761670827866,
+          "initial_factor_ratio": 0.7533009648323059,
+          "after_U_factor_ratio": 0.7534666657447815
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.07600393146276474,
+          "initial_factor_ratio": 0.9409181475639343,
+          "after_U_factor_ratio": 0.9411148428916931
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.18514983355998993,
+          "initial_factor_ratio": 0.10520526021718979,
+          "after_U_factor_ratio": 0.10591839253902435
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.797049343585968,
+          "initial_factor_ratio": 0.0008763468940742314,
+          "after_U_factor_ratio": 0.0009773446945473552
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.08133871853351593,
+          "initial_factor_ratio": 0.845305323600769,
+          "after_U_factor_ratio": 0.8454880118370056
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.08073694258928299,
+          "initial_factor_ratio": 1.1412540674209595,
+          "after_U_factor_ratio": 1.1414355039596558
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.21054750680923462,
+          "initial_factor_ratio": 0.11546653509140015,
+          "after_U_factor_ratio": 0.1165156364440918
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7809147834777832,
+          "initial_factor_ratio": 0.0008460160461254418,
+          "after_U_factor_ratio": 0.0009603581856936216
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.057847507297992706,
+          "initial_factor_ratio": 1.114689588546753,
+          "after_U_factor_ratio": 1.1150134801864624
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.059581875801086426,
+          "initial_factor_ratio": 1.4138514995574951,
+          "after_U_factor_ratio": 1.4141229391098022
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.19195587933063507,
+          "initial_factor_ratio": 0.15176333487033844,
+          "after_U_factor_ratio": 0.15311406552791595
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6806833744049072,
+          "initial_factor_ratio": 0.0013404755154624581,
+          "after_U_factor_ratio": 0.0014887228608131409
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.06561187654733658,
+          "initial_factor_ratio": 1.1300595998764038,
+          "after_U_factor_ratio": 1.1306570768356323
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.07502838224172592,
+          "initial_factor_ratio": 1.473636269569397,
+          "after_U_factor_ratio": 1.4738940000534058
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.20372307300567627,
+          "initial_factor_ratio": 0.13612918555736542,
+          "after_U_factor_ratio": 0.13766783475875854
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6479712724685669,
+          "initial_factor_ratio": 0.0018374503124505281,
+          "after_U_factor_ratio": 0.002046341774985194
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.0666123628616333,
+          "initial_factor_ratio": 1.07955801486969,
+          "after_U_factor_ratio": 1.0800079107284546
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06548158079385757,
+          "initial_factor_ratio": 1.421830654144287,
+          "after_U_factor_ratio": 1.4221998453140259
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.19886820018291473,
+          "initial_factor_ratio": 0.15743352472782135,
+          "after_U_factor_ratio": 0.1590857207775116
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5705764889717102,
+          "initial_factor_ratio": 0.0025094307493418455,
+          "after_U_factor_ratio": 0.0027152744587510824
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.06755207479000092,
+          "initial_factor_ratio": 1.1843757629394531,
+          "after_U_factor_ratio": 1.185205101966858
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.056496355682611465,
+          "initial_factor_ratio": 1.4953678846359253,
+          "after_U_factor_ratio": 1.4956480264663696
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.1694829761981964,
+          "initial_factor_ratio": 0.2005837857723236,
+          "after_U_factor_ratio": 0.20180894434452057
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5404693484306335,
+          "initial_factor_ratio": 0.0029035313054919243,
+          "after_U_factor_ratio": 0.0031124395318329334
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.08356618881225586,
+          "initial_factor_ratio": 1.1863272190093994,
+          "after_U_factor_ratio": 1.1874103546142578
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.06665632873773575,
+          "initial_factor_ratio": 1.396901249885559,
+          "after_U_factor_ratio": 1.3971943855285645
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.18648168444633484,
+          "initial_factor_ratio": 0.23060980439186096,
+          "after_U_factor_ratio": 0.23275892436504364
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.5032034516334534,
+          "initial_factor_ratio": 0.004479080904275179,
+          "after_U_factor_ratio": 0.004732645582407713
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.09402376413345337,
+          "initial_factor_ratio": 1.091022253036499,
+          "after_U_factor_ratio": 1.0932209491729736
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.07580666244029999,
+          "initial_factor_ratio": 1.379230260848999,
+          "after_U_factor_ratio": 1.380003809928894
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.1790989488363266,
+          "initial_factor_ratio": 0.2705467641353607,
+          "after_U_factor_ratio": 0.27272769808769226
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.44217419624328613,
+          "initial_factor_ratio": 0.007533345837146044,
+          "after_U_factor_ratio": 0.007783858571201563
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.1185208410024643,
+          "initial_factor_ratio": 1.0722929239273071,
+          "after_U_factor_ratio": 1.0742449760437012
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.08401062339544296,
+          "initial_factor_ratio": 1.3811185359954834,
+          "after_U_factor_ratio": 1.3821414709091187
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.1987849473953247,
+          "initial_factor_ratio": 0.282688707113266,
+          "after_U_factor_ratio": 0.2858753502368927
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.43592795729637146,
+          "initial_factor_ratio": 0.008976518176496029,
+          "after_U_factor_ratio": 0.009293693117797375
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.10798261314630508,
+          "initial_factor_ratio": 0.9351705312728882,
+          "after_U_factor_ratio": 0.93746018409729
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.09847982227802277,
+          "initial_factor_ratio": 1.0931222438812256,
+          "after_U_factor_ratio": 1.0949350595474243
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.15364336967468262,
+          "initial_factor_ratio": 0.2922095060348511,
+          "after_U_factor_ratio": 0.29427626729011536
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.4105316698551178,
+          "initial_factor_ratio": 0.01410403661429882,
+          "after_U_factor_ratio": 0.014307084493339062
+        }
+      ]
+    },
+    {
+      "source": "factorial_50k_seed0.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.05185657739639282,
+          "initial_factor_ratio": 0.5815868377685547,
+          "after_U_factor_ratio": 0.5824467539787292
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.06421081721782684,
+          "initial_factor_ratio": 0.6706458926200867,
+          "after_U_factor_ratio": 0.6710650324821472
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.24701182544231415,
+          "initial_factor_ratio": 0.059822335839271545,
+          "after_U_factor_ratio": 0.061044368892908096
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5502135157585144,
+          "initial_factor_ratio": 0.0025943447835743427,
+          "after_U_factor_ratio": 0.002696858486160636
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.06669355928897858,
+          "initial_factor_ratio": 0.4722595810890198,
+          "after_U_factor_ratio": 0.47296595573425293
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.07405751198530197,
+          "initial_factor_ratio": 0.7145835757255554,
+          "after_U_factor_ratio": 0.7154221534729004
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.20989619195461273,
+          "initial_factor_ratio": 0.07014287263154984,
+          "after_U_factor_ratio": 0.07109672576189041
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.6462448239326477,
+          "initial_factor_ratio": 0.001272768946364522,
+          "after_U_factor_ratio": 0.0014272170374169946
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.05071982741355896,
+          "initial_factor_ratio": 1.1595768928527832,
+          "after_U_factor_ratio": 1.159738540649414
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.049203116446733475,
+          "initial_factor_ratio": 1.3483532667160034,
+          "after_U_factor_ratio": 1.348090410232544
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.1366080641746521,
+          "initial_factor_ratio": 0.19272075593471527,
+          "after_U_factor_ratio": 0.1940680593252182
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7062253952026367,
+          "initial_factor_ratio": 0.0014594108797609806,
+          "after_U_factor_ratio": 0.0016717873513698578
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.04654563590884209,
+          "initial_factor_ratio": 1.3441919088363647,
+          "after_U_factor_ratio": 1.3447601795196533
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.054642148315906525,
+          "initial_factor_ratio": 1.6658717393875122,
+          "after_U_factor_ratio": 1.666560173034668
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.14246074855327606,
+          "initial_factor_ratio": 0.2240639477968216,
+          "after_U_factor_ratio": 0.22594155371189117
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.6845819354057312,
+          "initial_factor_ratio": 0.0012377832317724824,
+          "after_U_factor_ratio": 0.0014336473541334271
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.039292581379413605,
+          "initial_factor_ratio": 1.6062544584274292,
+          "after_U_factor_ratio": 1.606794834136963
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.046866271644830704,
+          "initial_factor_ratio": 1.9105005264282227,
+          "after_U_factor_ratio": 1.9106472730636597
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.13030962646007538,
+          "initial_factor_ratio": 0.26507848501205444,
+          "after_U_factor_ratio": 0.2668174207210541
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6307982802391052,
+          "initial_factor_ratio": 0.001819099998101592,
+          "after_U_factor_ratio": 0.002067313063889742
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.043777141720056534,
+          "initial_factor_ratio": 1.5917309522628784,
+          "after_U_factor_ratio": 1.592509388923645
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.05365253984928131,
+          "initial_factor_ratio": 1.9450080394744873,
+          "after_U_factor_ratio": 1.9449795484542847
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.15357479453086853,
+          "initial_factor_ratio": 0.2266198694705963,
+          "after_U_factor_ratio": 0.2287653237581253
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.5528166890144348,
+          "initial_factor_ratio": 0.002752297092229128,
+          "after_U_factor_ratio": 0.003053920343518257
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.05220375582575798,
+          "initial_factor_ratio": 1.4753291606903076,
+          "after_U_factor_ratio": 1.476385235786438
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.05382313206791878,
+          "initial_factor_ratio": 1.8357112407684326,
+          "after_U_factor_ratio": 1.8363854885101318
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.1544613540172577,
+          "initial_factor_ratio": 0.25643694400787354,
+          "after_U_factor_ratio": 0.25912830233573914
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5225627422332764,
+          "initial_factor_ratio": 0.003443252993747592,
+          "after_U_factor_ratio": 0.00378129119053483
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.05051693320274353,
+          "initial_factor_ratio": 1.537001132965088,
+          "after_U_factor_ratio": 1.5379141569137573
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.04426395148038864,
+          "initial_factor_ratio": 1.8739535808563232,
+          "after_U_factor_ratio": 1.87449312210083
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.11859294772148132,
+          "initial_factor_ratio": 0.30556076765060425,
+          "after_U_factor_ratio": 0.3072400391101837
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.45628637075424194,
+          "initial_factor_ratio": 0.005128938239067793,
+          "after_U_factor_ratio": 0.0055154189467430115
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.05688975378870964,
+          "initial_factor_ratio": 1.5601444244384766,
+          "after_U_factor_ratio": 1.5607391595840454
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.05566488206386566,
+          "initial_factor_ratio": 1.7884066104888916,
+          "after_U_factor_ratio": 1.789191484451294
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.1478475034236908,
+          "initial_factor_ratio": 0.3359336256980896,
+          "after_U_factor_ratio": 0.33894965052604675
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4109518229961395,
+          "initial_factor_ratio": 0.0066428417339921,
+          "after_U_factor_ratio": 0.007031511515378952
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.064403235912323,
+          "initial_factor_ratio": 1.4343819618225098,
+          "after_U_factor_ratio": 1.43647301197052
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.059872642159461975,
+          "initial_factor_ratio": 1.7428345680236816,
+          "after_U_factor_ratio": 1.7436209917068481
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.14230556786060333,
+          "initial_factor_ratio": 0.3701300621032715,
+          "after_U_factor_ratio": 0.3732038140296936
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.34622642397880554,
+          "initial_factor_ratio": 0.011119290255010128,
+          "after_U_factor_ratio": 0.011540554463863373
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.081355981528759,
+          "initial_factor_ratio": 1.3722739219665527,
+          "after_U_factor_ratio": 1.3748418092727661
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.06857255101203918,
+          "initial_factor_ratio": 1.6961352825164795,
+          "after_U_factor_ratio": 1.6975797414779663
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.15743546187877655,
+          "initial_factor_ratio": 0.38937073945999146,
+          "after_U_factor_ratio": 0.39331457018852234
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.3619239032268524,
+          "initial_factor_ratio": 0.0132724829018116,
+          "after_U_factor_ratio": 0.013820047490298748
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.0761081725358963,
+          "initial_factor_ratio": 1.2489274740219116,
+          "after_U_factor_ratio": 1.251595377922058
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07011846452951431,
+          "initial_factor_ratio": 1.4140816926956177,
+          "after_U_factor_ratio": 1.4161237478256226
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.12197805196046829,
+          "initial_factor_ratio": 0.43833455443382263,
+          "after_U_factor_ratio": 0.4411154091358185
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.328780859708786,
+          "initial_factor_ratio": 0.023186512291431427,
+          "after_U_factor_ratio": 0.02371099777519703
+        }
+      ]
+    },
+    {
+      "source": "factorial_50k_seed1.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.08143891394138336,
+          "initial_factor_ratio": 0.4425223171710968,
+          "after_U_factor_ratio": 0.44307252764701843
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.09937823563814163,
+          "initial_factor_ratio": 0.5343572497367859,
+          "after_U_factor_ratio": 0.5348588824272156
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.3477076590061188,
+          "initial_factor_ratio": 0.04362580180168152,
+          "after_U_factor_ratio": 0.04470720514655113
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6696523427963257,
+          "initial_factor_ratio": 0.001965706702321768,
+          "after_U_factor_ratio": 0.002039100043475628
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.09986057132482529,
+          "initial_factor_ratio": 0.3386075794696808,
+          "after_U_factor_ratio": 0.3388349115848541
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.10300926864147186,
+          "initial_factor_ratio": 0.5485016107559204,
+          "after_U_factor_ratio": 0.5488665699958801
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.2709469497203827,
+          "initial_factor_ratio": 0.050154250115156174,
+          "after_U_factor_ratio": 0.050821490585803986
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.8166050314903259,
+          "initial_factor_ratio": 0.0007485012174583972,
+          "after_U_factor_ratio": 0.0008203002507798374
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.07450921088457108,
+          "initial_factor_ratio": 0.7582948803901672,
+          "after_U_factor_ratio": 0.7586086392402649
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.07318577170372009,
+          "initial_factor_ratio": 0.947300374507904,
+          "after_U_factor_ratio": 0.9474385976791382
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.20220723748207092,
+          "initial_factor_ratio": 0.10502831637859344,
+          "after_U_factor_ratio": 0.10585201531648636
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.8216673731803894,
+          "initial_factor_ratio": 0.0008553477237001061,
+          "after_U_factor_ratio": 0.0009641515789553523
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.07504867762327194,
+          "initial_factor_ratio": 0.8522461652755737,
+          "after_U_factor_ratio": 0.8523445725440979
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.08153360337018967,
+          "initial_factor_ratio": 1.1461000442504883,
+          "after_U_factor_ratio": 1.1462726593017578
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.2010258138179779,
+          "initial_factor_ratio": 0.11557073891162872,
+          "after_U_factor_ratio": 0.1165337935090065
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.8014625906944275,
+          "initial_factor_ratio": 0.0008206455386243761,
+          "after_U_factor_ratio": 0.0009380332776345313
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.05782686546444893,
+          "initial_factor_ratio": 1.1215505599975586,
+          "after_U_factor_ratio": 1.122214674949646
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.05807570368051529,
+          "initial_factor_ratio": 1.4267117977142334,
+          "after_U_factor_ratio": 1.426811695098877
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.19217580556869507,
+          "initial_factor_ratio": 0.1527499258518219,
+          "after_U_factor_ratio": 0.15396852791309357
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6942061185836792,
+          "initial_factor_ratio": 0.0012987955706194043,
+          "after_U_factor_ratio": 0.001453749486245215
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.06408506631851196,
+          "initial_factor_ratio": 1.1355773210525513,
+          "after_U_factor_ratio": 1.136237621307373
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.07408583164215088,
+          "initial_factor_ratio": 1.4843047857284546,
+          "after_U_factor_ratio": 1.4844977855682373
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.20336617529392242,
+          "initial_factor_ratio": 0.1369870901107788,
+          "after_U_factor_ratio": 0.13847225904464722
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6505581736564636,
+          "initial_factor_ratio": 0.0018210035050287843,
+          "after_U_factor_ratio": 0.0020311472471803427
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.0678597167134285,
+          "initial_factor_ratio": 1.079990029335022,
+          "after_U_factor_ratio": 1.0805225372314453
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06486362963914871,
+          "initial_factor_ratio": 1.4265438318252563,
+          "after_U_factor_ratio": 1.4270124435424805
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.18906091153621674,
+          "initial_factor_ratio": 0.1571611613035202,
+          "after_U_factor_ratio": 0.15868112444877625
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5734952092170715,
+          "initial_factor_ratio": 0.002458968199789524,
+          "after_U_factor_ratio": 0.0026647038757801056
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.06904340535402298,
+          "initial_factor_ratio": 1.1865851879119873,
+          "after_U_factor_ratio": 1.1873940229415894
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.05856529250741005,
+          "initial_factor_ratio": 1.505225658416748,
+          "after_U_factor_ratio": 1.5055705308914185
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.1639844924211502,
+          "initial_factor_ratio": 0.1984090358018875,
+          "after_U_factor_ratio": 0.19961071014404297
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.540073037147522,
+          "initial_factor_ratio": 0.0028546492103487253,
+          "after_U_factor_ratio": 0.0030582370236516
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.07986556738615036,
+          "initial_factor_ratio": 1.1868482828140259,
+          "after_U_factor_ratio": 1.188027024269104
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.08067860454320908,
+          "initial_factor_ratio": 1.404729962348938,
+          "after_U_factor_ratio": 1.405436635017395
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.1811819076538086,
+          "initial_factor_ratio": 0.23049390316009521,
+          "after_U_factor_ratio": 0.23225811123847961
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.5070511698722839,
+          "initial_factor_ratio": 0.004634990356862545,
+          "after_U_factor_ratio": 0.004899709019809961
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.09710681438446045,
+          "initial_factor_ratio": 1.099424123764038,
+          "after_U_factor_ratio": 1.101300597190857
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.07136190682649612,
+          "initial_factor_ratio": 1.3895272016525269,
+          "after_U_factor_ratio": 1.390014886856079
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.17511913180351257,
+          "initial_factor_ratio": 0.27049753069877625,
+          "after_U_factor_ratio": 0.27288761734962463
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.4214170277118683,
+          "initial_factor_ratio": 0.008014275692403316,
+          "after_U_factor_ratio": 0.008256608620285988
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.11002559959888458,
+          "initial_factor_ratio": 1.0794341564178467,
+          "after_U_factor_ratio": 1.0816468000411987
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.07821112871170044,
+          "initial_factor_ratio": 1.39854896068573,
+          "after_U_factor_ratio": 1.3997573852539062
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.19588355720043182,
+          "initial_factor_ratio": 0.2839178442955017,
+          "after_U_factor_ratio": 0.2868766784667969
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4422931969165802,
+          "initial_factor_ratio": 0.008910927921533585,
+          "after_U_factor_ratio": 0.009239334613084793
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.10438335686922073,
+          "initial_factor_ratio": 0.9421625137329102,
+          "after_U_factor_ratio": 0.9445708990097046
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.1024436429142952,
+          "initial_factor_ratio": 1.1079615354537964,
+          "after_U_factor_ratio": 1.1093451976776123
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.17217887938022614,
+          "initial_factor_ratio": 0.2931939661502838,
+          "after_U_factor_ratio": 0.2957533001899719
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.40916258096694946,
+          "initial_factor_ratio": 0.014700869098305702,
+          "after_U_factor_ratio": 0.014877225272357464
+        }
+      ]
+    },
+    {
+      "source": "factorial_50k_seed1.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.058248307555913925,
+          "initial_factor_ratio": 0.5856534838676453,
+          "after_U_factor_ratio": 0.5866361260414124
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.07191376388072968,
+          "initial_factor_ratio": 0.6763752102851868,
+          "after_U_factor_ratio": 0.6768187880516052
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.23786765336990356,
+          "initial_factor_ratio": 0.060038499534130096,
+          "after_U_factor_ratio": 0.06120061129331589
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5486328601837158,
+          "initial_factor_ratio": 0.0025870210956782103,
+          "after_U_factor_ratio": 0.00270023662596941
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.061021558940410614,
+          "initial_factor_ratio": 0.4744105041027069,
+          "after_U_factor_ratio": 0.4749060869216919
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.07628398388624191,
+          "initial_factor_ratio": 0.7174914479255676,
+          "after_U_factor_ratio": 0.7182217836380005
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.21374019980430603,
+          "initial_factor_ratio": 0.06984598189592361,
+          "after_U_factor_ratio": 0.0708278939127922
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.6449505090713501,
+          "initial_factor_ratio": 0.0012639486230909824,
+          "after_U_factor_ratio": 0.0014157085679471493
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.05102546885609627,
+          "initial_factor_ratio": 1.1634775400161743,
+          "after_U_factor_ratio": 1.163735270500183
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.05255196988582611,
+          "initial_factor_ratio": 1.3531954288482666,
+          "after_U_factor_ratio": 1.3528252840042114
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.14935122430324554,
+          "initial_factor_ratio": 0.19244244694709778,
+          "after_U_factor_ratio": 0.19399839639663696
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.6766525506973267,
+          "initial_factor_ratio": 0.001414086320437491,
+          "after_U_factor_ratio": 0.0016109003918245435
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.04895191639661789,
+          "initial_factor_ratio": 1.3531670570373535,
+          "after_U_factor_ratio": 1.353893518447876
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.052864499390125275,
+          "initial_factor_ratio": 1.6758097410202026,
+          "after_U_factor_ratio": 1.6760997772216797
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.12759728729724884,
+          "initial_factor_ratio": 0.2245197296142578,
+          "after_U_factor_ratio": 0.2260141223669052
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.707635760307312,
+          "initial_factor_ratio": 0.0011995689710602164,
+          "after_U_factor_ratio": 0.001401852467097342
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.03978786617517471,
+          "initial_factor_ratio": 1.612131118774414,
+          "after_U_factor_ratio": 1.6126375198364258
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.047086555510759354,
+          "initial_factor_ratio": 1.9215145111083984,
+          "after_U_factor_ratio": 1.9214190244674683
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.1377432942390442,
+          "initial_factor_ratio": 0.26609545946121216,
+          "after_U_factor_ratio": 0.26811325550079346
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6365171670913696,
+          "initial_factor_ratio": 0.0017590477364137769,
+          "after_U_factor_ratio": 0.0019926761742681265
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.04448392242193222,
+          "initial_factor_ratio": 1.6005171537399292,
+          "after_U_factor_ratio": 1.6010818481445312
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.05280817672610283,
+          "initial_factor_ratio": 1.9571707248687744,
+          "after_U_factor_ratio": 1.9578957557678223
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.15503068268299103,
+          "initial_factor_ratio": 0.2271881252527237,
+          "after_U_factor_ratio": 0.22937998175621033
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.5516391396522522,
+          "initial_factor_ratio": 0.0027348643634468317,
+          "after_U_factor_ratio": 0.0030376529321074486
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.05064508691430092,
+          "initial_factor_ratio": 1.4786250591278076,
+          "after_U_factor_ratio": 1.479470133781433
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.05463960021734238,
+          "initial_factor_ratio": 1.8434064388275146,
+          "after_U_factor_ratio": 1.843991756439209
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.15161548554897308,
+          "initial_factor_ratio": 0.25603824853897095,
+          "after_U_factor_ratio": 0.2584531605243683
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5080136060714722,
+          "initial_factor_ratio": 0.0033969911746680737,
+          "after_U_factor_ratio": 0.0037004672922194004
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.04738618806004524,
+          "initial_factor_ratio": 1.5406856536865234,
+          "after_U_factor_ratio": 1.5415772199630737
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.045107074081897736,
+          "initial_factor_ratio": 1.8884119987487793,
+          "after_U_factor_ratio": 1.888929009437561
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.12007282674312592,
+          "initial_factor_ratio": 0.3044218420982361,
+          "after_U_factor_ratio": 0.30608487129211426
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.46563735604286194,
+          "initial_factor_ratio": 0.005102742463350296,
+          "after_U_factor_ratio": 0.005509721580892801
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.0570203959941864,
+          "initial_factor_ratio": 1.5632299184799194,
+          "after_U_factor_ratio": 1.5644832849502563
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.0566234365105629,
+          "initial_factor_ratio": 1.8013168573379517,
+          "after_U_factor_ratio": 1.802037000656128
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.15667741000652313,
+          "initial_factor_ratio": 0.3355450928211212,
+          "after_U_factor_ratio": 0.3388613164424896
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4104613661766052,
+          "initial_factor_ratio": 0.006885741837322712,
+          "after_U_factor_ratio": 0.007306261453777552
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.06328488886356354,
+          "initial_factor_ratio": 1.439538836479187,
+          "after_U_factor_ratio": 1.442449927330017
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.05969630554318428,
+          "initial_factor_ratio": 1.7521181106567383,
+          "after_U_factor_ratio": 1.752611756324768
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.14223113656044006,
+          "initial_factor_ratio": 0.3697744309902191,
+          "after_U_factor_ratio": 0.3728870153427124
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.3536572754383087,
+          "initial_factor_ratio": 0.011793198995292187,
+          "after_U_factor_ratio": 0.012243199162185192
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.07836467027664185,
+          "initial_factor_ratio": 1.380654215812683,
+          "after_U_factor_ratio": 1.3834694623947144
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.06967301666736603,
+          "initial_factor_ratio": 1.7112677097320557,
+          "after_U_factor_ratio": 1.712654709815979
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.1464119702577591,
+          "initial_factor_ratio": 0.3900843560695648,
+          "after_U_factor_ratio": 0.39334237575531006
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.3738371729850769,
+          "initial_factor_ratio": 0.013094587251543999,
+          "after_U_factor_ratio": 0.013666816055774689
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.07014317810535431,
+          "initial_factor_ratio": 1.2567205429077148,
+          "after_U_factor_ratio": 1.2599642276763916
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07091598212718964,
+          "initial_factor_ratio": 1.429732084274292,
+          "after_U_factor_ratio": 1.4318684339523315
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.14242886006832123,
+          "initial_factor_ratio": 0.4399441182613373,
+          "after_U_factor_ratio": 0.4435119330883026
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.32630202174186707,
+          "initial_factor_ratio": 0.02432914264500141,
+          "after_U_factor_ratio": 0.02484433725476265
+        }
+      ]
+    },
+    {
+      "source": "factorial_50k_seed2.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.0746983215212822,
+          "initial_factor_ratio": 0.4354349970817566,
+          "after_U_factor_ratio": 0.4359479248523712
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.09599151462316513,
+          "initial_factor_ratio": 0.5247752666473389,
+          "after_U_factor_ratio": 0.5253613591194153
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.3229353725910187,
+          "initial_factor_ratio": 0.043009378015995026,
+          "after_U_factor_ratio": 0.043908823281526566
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6692987084388733,
+          "initial_factor_ratio": 0.0019416863797232509,
+          "after_U_factor_ratio": 0.002004853915423155
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.09993308782577515,
+          "initial_factor_ratio": 0.33333268761634827,
+          "after_U_factor_ratio": 0.3335520923137665
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.09713297337293625,
+          "initial_factor_ratio": 0.5391035676002502,
+          "after_U_factor_ratio": 0.5393863320350647
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.252101331949234,
+          "initial_factor_ratio": 0.04975160211324692,
+          "after_U_factor_ratio": 0.0503026507794857
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.8020974397659302,
+          "initial_factor_ratio": 0.0007398056332021952,
+          "after_U_factor_ratio": 0.000811471720226109
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.08171168714761734,
+          "initial_factor_ratio": 0.7483825087547302,
+          "after_U_factor_ratio": 0.7486459016799927
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.07792279124259949,
+          "initial_factor_ratio": 0.934345543384552,
+          "after_U_factor_ratio": 0.9344669580459595
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.2064686119556427,
+          "initial_factor_ratio": 0.10395932197570801,
+          "after_U_factor_ratio": 0.10476502031087875
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.8096655011177063,
+          "initial_factor_ratio": 0.0008449133601970971,
+          "after_U_factor_ratio": 0.0009507516515441239
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.07678740471601486,
+          "initial_factor_ratio": 0.8426631689071655,
+          "after_U_factor_ratio": 0.8429526686668396
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.07984533905982971,
+          "initial_factor_ratio": 1.136086344718933,
+          "after_U_factor_ratio": 1.1362910270690918
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.18827463686466217,
+          "initial_factor_ratio": 0.11405356228351593,
+          "after_U_factor_ratio": 0.11498533934354782
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.8095848560333252,
+          "initial_factor_ratio": 0.0008396466728299856,
+          "after_U_factor_ratio": 0.0009592582355253398
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.05903176590800285,
+          "initial_factor_ratio": 1.109492301940918,
+          "after_U_factor_ratio": 1.1097157001495361
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.0568440705537796,
+          "initial_factor_ratio": 1.4089395999908447,
+          "after_U_factor_ratio": 1.4090843200683594
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.18026189506053925,
+          "initial_factor_ratio": 0.1510811448097229,
+          "after_U_factor_ratio": 0.1521887481212616
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6973389387130737,
+          "initial_factor_ratio": 0.0013005327200517058,
+          "after_U_factor_ratio": 0.0014509405009448528
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.05837813392281532,
+          "initial_factor_ratio": 1.127637505531311,
+          "after_U_factor_ratio": 1.128095269203186
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.07201698422431946,
+          "initial_factor_ratio": 1.4676529169082642,
+          "after_U_factor_ratio": 1.4679142236709595
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.19481982290744781,
+          "initial_factor_ratio": 0.13505154848098755,
+          "after_U_factor_ratio": 0.13626930117607117
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6408538818359375,
+          "initial_factor_ratio": 0.0017925386782735586,
+          "after_U_factor_ratio": 0.0019907571841031313
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.06464460492134094,
+          "initial_factor_ratio": 1.0772159099578857,
+          "after_U_factor_ratio": 1.0776331424713135
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06697725504636765,
+          "initial_factor_ratio": 1.419369101524353,
+          "after_U_factor_ratio": 1.4196339845657349
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.20884151756763458,
+          "initial_factor_ratio": 0.15559545159339905,
+          "after_U_factor_ratio": 0.15731240808963776
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5753036141395569,
+          "initial_factor_ratio": 0.0025099015329033136,
+          "after_U_factor_ratio": 0.002713509602472186
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.06357238441705704,
+          "initial_factor_ratio": 1.185703992843628,
+          "after_U_factor_ratio": 1.1863595247268677
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.057481881231069565,
+          "initial_factor_ratio": 1.4975342750549316,
+          "after_U_factor_ratio": 1.4979945421218872
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.16629226505756378,
+          "initial_factor_ratio": 0.19876199960708618,
+          "after_U_factor_ratio": 0.19998158514499664
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5663617253303528,
+          "initial_factor_ratio": 0.002909725299105048,
+          "after_U_factor_ratio": 0.0031298939138650894
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.08146399259567261,
+          "initial_factor_ratio": 1.1825110912322998,
+          "after_U_factor_ratio": 1.183616042137146
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.07014694809913635,
+          "initial_factor_ratio": 1.3934431076049805,
+          "after_U_factor_ratio": 1.3939870595932007
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.18522630631923676,
+          "initial_factor_ratio": 0.23075558245182037,
+          "after_U_factor_ratio": 0.2325681895017624
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4882414638996124,
+          "initial_factor_ratio": 0.00476066954433918,
+          "after_U_factor_ratio": 0.005001549143344164
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.09522305428981781,
+          "initial_factor_ratio": 1.0894572734832764,
+          "after_U_factor_ratio": 1.0912506580352783
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.06904270499944687,
+          "initial_factor_ratio": 1.3746671676635742,
+          "after_U_factor_ratio": 1.375365972518921
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.18111519515514374,
+          "initial_factor_ratio": 0.2712334394454956,
+          "after_U_factor_ratio": 0.2735159397125244
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.4237615168094635,
+          "initial_factor_ratio": 0.007845727726817131,
+          "after_U_factor_ratio": 0.008091643452644348
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.11771856248378754,
+          "initial_factor_ratio": 1.072989583015442,
+          "after_U_factor_ratio": 1.074722170829773
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.08126689493656158,
+          "initial_factor_ratio": 1.3831223249435425,
+          "after_U_factor_ratio": 1.3840985298156738
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.1908789873123169,
+          "initial_factor_ratio": 0.28301388025283813,
+          "after_U_factor_ratio": 0.2857275903224945
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4400181472301483,
+          "initial_factor_ratio": 0.009238707832992077,
+          "after_U_factor_ratio": 0.009566732682287693
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.10614017397165298,
+          "initial_factor_ratio": 0.9425798654556274,
+          "after_U_factor_ratio": 0.9444205164909363
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.0959685817360878,
+          "initial_factor_ratio": 1.092753529548645,
+          "after_U_factor_ratio": 1.0942740440368652
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.16148781776428223,
+          "initial_factor_ratio": 0.2909580171108246,
+          "after_U_factor_ratio": 0.29337841272354126
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.40062415599823,
+          "initial_factor_ratio": 0.014659848064184189,
+          "after_U_factor_ratio": 0.01487790048122406
+        }
+      ]
+    },
+    {
+      "source": "factorial_50k_seed2.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.055774789303541183,
+          "initial_factor_ratio": 0.5839520692825317,
+          "after_U_factor_ratio": 0.5849167108535767
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.07468222081661224,
+          "initial_factor_ratio": 0.6730202436447144,
+          "after_U_factor_ratio": 0.6740096211433411
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.26002994179725647,
+          "initial_factor_ratio": 0.059919323772192,
+          "after_U_factor_ratio": 0.061270635575056076
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.5274431109428406,
+          "initial_factor_ratio": 0.002585268346592784,
+          "after_U_factor_ratio": 0.0026877925265580416
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.060645248740911484,
+          "initial_factor_ratio": 0.4736652672290802,
+          "after_U_factor_ratio": 0.4740382730960846
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.07803676277399063,
+          "initial_factor_ratio": 0.7146790027618408,
+          "after_U_factor_ratio": 0.7152929902076721
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.2384786456823349,
+          "initial_factor_ratio": 0.07006539404392242,
+          "after_U_factor_ratio": 0.07133248448371887
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.628961443901062,
+          "initial_factor_ratio": 0.0012608059914782643,
+          "after_U_factor_ratio": 0.0014013720210641623
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.05096730217337608,
+          "initial_factor_ratio": 1.1594995260238647,
+          "after_U_factor_ratio": 1.160016417503357
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.05304432660341263,
+          "initial_factor_ratio": 1.3455041646957397,
+          "after_U_factor_ratio": 1.3450844287872314
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.13123078644275665,
+          "initial_factor_ratio": 0.1920977085828781,
+          "after_U_factor_ratio": 0.19331756234169006
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.6865700483322144,
+          "initial_factor_ratio": 0.001412070938386023,
+          "after_U_factor_ratio": 0.0016095442697405815
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.048644691705703735,
+          "initial_factor_ratio": 1.3481643199920654,
+          "after_U_factor_ratio": 1.3487365245819092
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.05230434611439705,
+          "initial_factor_ratio": 1.6664425134658813,
+          "after_U_factor_ratio": 1.6669076681137085
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.12799333035945892,
+          "initial_factor_ratio": 0.2241245061159134,
+          "after_U_factor_ratio": 0.22571879625320435
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.696479856967926,
+          "initial_factor_ratio": 0.0012330723693594337,
+          "after_U_factor_ratio": 0.0014366026734933257
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.03987182676792145,
+          "initial_factor_ratio": 1.6081022024154663,
+          "after_U_factor_ratio": 1.6083999872207642
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.05112762749195099,
+          "initial_factor_ratio": 1.9126160144805908,
+          "after_U_factor_ratio": 1.912973165512085
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.1416422426700592,
+          "initial_factor_ratio": 0.26566141843795776,
+          "after_U_factor_ratio": 0.2677231431007385
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6045159697532654,
+          "initial_factor_ratio": 0.0017687890212982893,
+          "after_U_factor_ratio": 0.001984010450541973
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.044514406472444534,
+          "initial_factor_ratio": 1.5984946489334106,
+          "after_U_factor_ratio": 1.5991965532302856
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.052483174949884415,
+          "initial_factor_ratio": 1.951935052871704,
+          "after_U_factor_ratio": 1.9523892402648926
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.15567733347415924,
+          "initial_factor_ratio": 0.22635620832443237,
+          "after_U_factor_ratio": 0.22853438556194305
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.5659489631652832,
+          "initial_factor_ratio": 0.002715562703087926,
+          "after_U_factor_ratio": 0.003027536440640688
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.05077371746301651,
+          "initial_factor_ratio": 1.4815952777862549,
+          "after_U_factor_ratio": 1.4823726415634155
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.05293958634138107,
+          "initial_factor_ratio": 1.8439832925796509,
+          "after_U_factor_ratio": 1.8444786071777344
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.1562579870223999,
+          "initial_factor_ratio": 0.2558935284614563,
+          "after_U_factor_ratio": 0.25848516821861267
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5113214254379272,
+          "initial_factor_ratio": 0.0034338487312197685,
+          "after_U_factor_ratio": 0.0037485514767467976
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.046929001808166504,
+          "initial_factor_ratio": 1.5438034534454346,
+          "after_U_factor_ratio": 1.5446072816848755
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.046966809779405594,
+          "initial_factor_ratio": 1.884587049484253,
+          "after_U_factor_ratio": 1.884742021560669
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.12561412155628204,
+          "initial_factor_ratio": 0.30523020029067993,
+          "after_U_factor_ratio": 0.30691978335380554
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.45768895745277405,
+          "initial_factor_ratio": 0.005142681300640106,
+          "after_U_factor_ratio": 0.005529295187443495
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.05767359584569931,
+          "initial_factor_ratio": 1.562766671180725,
+          "after_U_factor_ratio": 1.5639082193374634
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.05101831257343292,
+          "initial_factor_ratio": 1.7922911643981934,
+          "after_U_factor_ratio": 1.7929521799087524
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.14207340776920319,
+          "initial_factor_ratio": 0.33639585971832275,
+          "after_U_factor_ratio": 0.33892709016799927
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4177190065383911,
+          "initial_factor_ratio": 0.007078093010932207,
+          "after_U_factor_ratio": 0.007503661792725325
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.06673354655504227,
+          "initial_factor_ratio": 1.43551504611969,
+          "after_U_factor_ratio": 1.4378386735916138
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.061489615589380264,
+          "initial_factor_ratio": 1.7416259050369263,
+          "after_U_factor_ratio": 1.7426429986953735
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.13504379987716675,
+          "initial_factor_ratio": 0.3707343637943268,
+          "after_U_factor_ratio": 0.37330660223960876
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.3476424515247345,
+          "initial_factor_ratio": 0.011530592106282711,
+          "after_U_factor_ratio": 0.011969849467277527
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.07905194163322449,
+          "initial_factor_ratio": 1.373818278312683,
+          "after_U_factor_ratio": 1.3759284019470215
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.06940789520740509,
+          "initial_factor_ratio": 1.6967952251434326,
+          "after_U_factor_ratio": 1.6982346773147583
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.14745742082595825,
+          "initial_factor_ratio": 0.3890252113342285,
+          "after_U_factor_ratio": 0.39239510893821716
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.3684053421020508,
+          "initial_factor_ratio": 0.013611585833132267,
+          "after_U_factor_ratio": 0.0142006054520607
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.07752764225006104,
+          "initial_factor_ratio": 1.251448631286621,
+          "after_U_factor_ratio": 1.2550569772720337
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07290881872177124,
+          "initial_factor_ratio": 1.4125932455062866,
+          "after_U_factor_ratio": 1.414608120918274
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.15131688117980957,
+          "initial_factor_ratio": 0.4365290105342865,
+          "after_U_factor_ratio": 0.4409649968147278
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.3211817145347595,
+          "initial_factor_ratio": 0.02373768948018551,
+          "after_U_factor_ratio": 0.024286163970828056
+        }
+      ]
+    },
+    {
+      "source": "cal4_low_50k_seed0.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.08373130112886429,
+          "initial_factor_ratio": 0.4243912100791931,
+          "after_U_factor_ratio": 0.4250032305717468
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.1043444350361824,
+          "initial_factor_ratio": 0.5049962997436523,
+          "after_U_factor_ratio": 0.5052061080932617
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.31879663467407227,
+          "initial_factor_ratio": 0.04512344300746918,
+          "after_U_factor_ratio": 0.04605938121676445
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.7034631371498108,
+          "initial_factor_ratio": 0.0017286335350945592,
+          "after_U_factor_ratio": 0.0017786332173272967
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.10795427113771439,
+          "initial_factor_ratio": 0.31128522753715515,
+          "after_U_factor_ratio": 0.31158217787742615
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.12684237957000732,
+          "initial_factor_ratio": 0.5085251331329346,
+          "after_U_factor_ratio": 0.5088567137718201
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.29634544253349304,
+          "initial_factor_ratio": 0.05106871947646141,
+          "after_U_factor_ratio": 0.051770541816949844
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.8738254308700562,
+          "initial_factor_ratio": 0.0006123851635493338,
+          "after_U_factor_ratio": 0.0006613456062041223
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.08965830504894257,
+          "initial_factor_ratio": 0.7234441041946411,
+          "after_U_factor_ratio": 0.7236388325691223
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.07864192128181458,
+          "initial_factor_ratio": 0.9078474640846252,
+          "after_U_factor_ratio": 0.9079101085662842
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.20052529871463776,
+          "initial_factor_ratio": 0.10624781250953674,
+          "after_U_factor_ratio": 0.10698657482862473
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.8855370283126831,
+          "initial_factor_ratio": 0.0007693381048738956,
+          "after_U_factor_ratio": 0.0008523130090907216
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.08181992918252945,
+          "initial_factor_ratio": 0.8072426915168762,
+          "after_U_factor_ratio": 0.8075212836265564
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.08816850930452347,
+          "initial_factor_ratio": 1.0872902870178223,
+          "after_U_factor_ratio": 1.0874030590057373
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.20175887644290924,
+          "initial_factor_ratio": 0.11669044941663742,
+          "after_U_factor_ratio": 0.11759282648563385
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.8398815393447876,
+          "initial_factor_ratio": 0.0007778037688694894,
+          "after_U_factor_ratio": 0.0008688009111210704
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.0640261098742485,
+          "initial_factor_ratio": 1.0767674446105957,
+          "after_U_factor_ratio": 1.0771307945251465
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.0625128298997879,
+          "initial_factor_ratio": 1.3727797269821167,
+          "after_U_factor_ratio": 1.3729294538497925
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.21143211424350739,
+          "initial_factor_ratio": 0.1551022231578827,
+          "after_U_factor_ratio": 0.1564522385597229
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.7351962924003601,
+          "initial_factor_ratio": 0.0012445702450349927,
+          "after_U_factor_ratio": 0.0013659524265676737
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.08145200461149216,
+          "initial_factor_ratio": 1.0776253938674927,
+          "after_U_factor_ratio": 1.0782761573791504
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.07777611911296844,
+          "initial_factor_ratio": 1.421217679977417,
+          "after_U_factor_ratio": 1.4211746454238892
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.2229808121919632,
+          "initial_factor_ratio": 0.13881900906562805,
+          "after_U_factor_ratio": 0.14035138487815857
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6811385154724121,
+          "initial_factor_ratio": 0.0017225773772224784,
+          "after_U_factor_ratio": 0.0018933754181489348
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.07431720942258835,
+          "initial_factor_ratio": 1.0319849252700806,
+          "after_U_factor_ratio": 1.0323642492294312
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.07359706610441208,
+          "initial_factor_ratio": 1.3668677806854248,
+          "after_U_factor_ratio": 1.3671241998672485
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.2096116691827774,
+          "initial_factor_ratio": 0.15992915630340576,
+          "after_U_factor_ratio": 0.16147631406784058
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.6113412380218506,
+          "initial_factor_ratio": 0.0022752610966563225,
+          "after_U_factor_ratio": 0.0024244084488600492
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.07993121445178986,
+          "initial_factor_ratio": 1.1169708967208862,
+          "after_U_factor_ratio": 1.1176751852035522
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.06524068117141724,
+          "initial_factor_ratio": 1.412037968635559,
+          "after_U_factor_ratio": 1.4122850894927979
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.16438302397727966,
+          "initial_factor_ratio": 0.19864687323570251,
+          "after_U_factor_ratio": 0.19969113171100616
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5966171026229858,
+          "initial_factor_ratio": 0.002405356615781784,
+          "after_U_factor_ratio": 0.0025618101935833693
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.09828108549118042,
+          "initial_factor_ratio": 1.1101818084716797,
+          "after_U_factor_ratio": 1.111168384552002
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.08181492984294891,
+          "initial_factor_ratio": 1.3057202100753784,
+          "after_U_factor_ratio": 1.3064568042755127
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.19965870678424835,
+          "initial_factor_ratio": 0.23208360373973846,
+          "after_U_factor_ratio": 0.23420347273349762
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.5429569482803345,
+          "initial_factor_ratio": 0.0034540530759841204,
+          "after_U_factor_ratio": 0.0036086661275476217
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.10576628148555756,
+          "initial_factor_ratio": 1.006791114807129,
+          "after_U_factor_ratio": 1.008622407913208
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.08064147084951401,
+          "initial_factor_ratio": 1.2863128185272217,
+          "after_U_factor_ratio": 1.2871215343475342
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.20421507954597473,
+          "initial_factor_ratio": 0.27478063106536865,
+          "after_U_factor_ratio": 0.27731287479400635
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.5005039572715759,
+          "initial_factor_ratio": 0.005974211264401674,
+          "after_U_factor_ratio": 0.006115775555372238
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.12798967957496643,
+          "initial_factor_ratio": 1.007623553276062,
+          "after_U_factor_ratio": 1.0090391635894775
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.09430917352437973,
+          "initial_factor_ratio": 1.3046056032180786,
+          "after_U_factor_ratio": 1.3057280778884888
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.1965765506029129,
+          "initial_factor_ratio": 0.2857721447944641,
+          "after_U_factor_ratio": 0.28816232085227966
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.5030168890953064,
+          "initial_factor_ratio": 0.007232554256916046,
+          "after_U_factor_ratio": 0.007433737628161907
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.12693709135055542,
+          "initial_factor_ratio": 0.8579605221748352,
+          "after_U_factor_ratio": 0.8597654700279236
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.10872168838977814,
+          "initial_factor_ratio": 1.0078667402267456,
+          "after_U_factor_ratio": 1.0093841552734375
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.17769981920719147,
+          "initial_factor_ratio": 0.2881796360015869,
+          "after_U_factor_ratio": 0.29017993807792664
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.4699569344520569,
+          "initial_factor_ratio": 0.010113290511071682,
+          "after_U_factor_ratio": 0.0102030448615551
+        }
+      ]
+    },
+    {
+      "source": "cal4_low_50k_seed0.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.06565801054239273,
+          "initial_factor_ratio": 0.4466162919998169,
+          "after_U_factor_ratio": 0.4472666084766388
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.0832509845495224,
+          "initial_factor_ratio": 0.5244767069816589,
+          "after_U_factor_ratio": 0.5248661041259766
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.2889489531517029,
+          "initial_factor_ratio": 0.04465395212173462,
+          "after_U_factor_ratio": 0.045567452907562256
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6029324531555176,
+          "initial_factor_ratio": 0.0018683095695450902,
+          "after_U_factor_ratio": 0.0019284702138975263
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.07573150098323822,
+          "initial_factor_ratio": 0.35224056243896484,
+          "after_U_factor_ratio": 0.3525574505329132
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.09259384125471115,
+          "initial_factor_ratio": 0.5497738718986511,
+          "after_U_factor_ratio": 0.5501764416694641
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.24968189001083374,
+          "initial_factor_ratio": 0.050375137478113174,
+          "after_U_factor_ratio": 0.05113997310400009
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.6936537623405457,
+          "initial_factor_ratio": 0.0008894309867173433,
+          "after_U_factor_ratio": 0.0009783407440409064
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.07115474343299866,
+          "initial_factor_ratio": 0.737555980682373,
+          "after_U_factor_ratio": 0.7378719449043274
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.07355193793773651,
+          "initial_factor_ratio": 0.8835892081260681,
+          "after_U_factor_ratio": 0.8837735056877136
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.19865423440933228,
+          "initial_factor_ratio": 0.10575032979249954,
+          "after_U_factor_ratio": 0.10676031559705734
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7839617729187012,
+          "initial_factor_ratio": 0.000972467300016433,
+          "after_U_factor_ratio": 0.0010975084733217955
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.06489401310682297,
+          "initial_factor_ratio": 0.8335511684417725,
+          "after_U_factor_ratio": 0.833631694316864
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.07313321530818939,
+          "initial_factor_ratio": 1.0653609037399292,
+          "after_U_factor_ratio": 1.0658034086227417
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.19453179836273193,
+          "initial_factor_ratio": 0.11490071564912796,
+          "after_U_factor_ratio": 0.11604632437229156
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.765620768070221,
+          "initial_factor_ratio": 0.0008641040185466409,
+          "after_U_factor_ratio": 0.0009876389522105455
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.054980549961328506,
+          "initial_factor_ratio": 1.0684601068496704,
+          "after_U_factor_ratio": 1.0685279369354248
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.05879806727170944,
+          "initial_factor_ratio": 1.3204102516174316,
+          "after_U_factor_ratio": 1.3206740617752075
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.1806696653366089,
+          "initial_factor_ratio": 0.1512279361486435,
+          "after_U_factor_ratio": 0.15270139276981354
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6852408051490784,
+          "initial_factor_ratio": 0.0013248606119304895,
+          "after_U_factor_ratio": 0.0014824565732851624
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.056088048964738846,
+          "initial_factor_ratio": 1.0909700393676758,
+          "after_U_factor_ratio": 1.0914562940597534
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.06946753710508347,
+          "initial_factor_ratio": 1.3810008764266968,
+          "after_U_factor_ratio": 1.381309986114502
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.1970798373222351,
+          "initial_factor_ratio": 0.13578231632709503,
+          "after_U_factor_ratio": 0.13739646971225739
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6428495049476624,
+          "initial_factor_ratio": 0.0018966535571962595,
+          "after_U_factor_ratio": 0.002111016074195504
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.0627821758389473,
+          "initial_factor_ratio": 1.0399341583251953,
+          "after_U_factor_ratio": 1.0404118299484253
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.07361333817243576,
+          "initial_factor_ratio": 1.3319941759109497,
+          "after_U_factor_ratio": 1.3325952291488647
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.20681744813919067,
+          "initial_factor_ratio": 0.15946021676063538,
+          "after_U_factor_ratio": 0.1615729182958603
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5685604810714722,
+          "initial_factor_ratio": 0.002404828555881977,
+          "after_U_factor_ratio": 0.0026011995505541563
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.06016559898853302,
+          "initial_factor_ratio": 1.0972477197647095,
+          "after_U_factor_ratio": 1.0976874828338623
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.055603086948394775,
+          "initial_factor_ratio": 1.3767733573913574,
+          "after_U_factor_ratio": 1.3772554397583008
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.16806335747241974,
+          "initial_factor_ratio": 0.19815023243427277,
+          "after_U_factor_ratio": 0.19967497885227203
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5280152559280396,
+          "initial_factor_ratio": 0.0030826616566628218,
+          "after_U_factor_ratio": 0.0033139875158667564
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.07704941928386688,
+          "initial_factor_ratio": 1.1154319047927856,
+          "after_U_factor_ratio": 1.1159590482711792
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.06196248531341553,
+          "initial_factor_ratio": 1.3146802186965942,
+          "after_U_factor_ratio": 1.3149783611297607
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.16840742528438568,
+          "initial_factor_ratio": 0.22762344777584076,
+          "after_U_factor_ratio": 0.22939971089363098
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.460173636674881,
+          "initial_factor_ratio": 0.004097873345017433,
+          "after_U_factor_ratio": 0.004304814618080854
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.08855941146612167,
+          "initial_factor_ratio": 1.035345196723938,
+          "after_U_factor_ratio": 1.0372626781463623
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.0703316256403923,
+          "initial_factor_ratio": 1.3040488958358765,
+          "after_U_factor_ratio": 1.304336428642273
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.1680155247449875,
+          "initial_factor_ratio": 0.2668391168117523,
+          "after_U_factor_ratio": 0.26902249455451965
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.42365992069244385,
+          "initial_factor_ratio": 0.007373117376118898,
+          "after_U_factor_ratio": 0.007642335724085569
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.0955621600151062,
+          "initial_factor_ratio": 1.0330201387405396,
+          "after_U_factor_ratio": 1.0348246097564697
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.0866890475153923,
+          "initial_factor_ratio": 1.3088642358779907,
+          "after_U_factor_ratio": 1.3101166486740112
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.16847160458564758,
+          "initial_factor_ratio": 0.284360408782959,
+          "after_U_factor_ratio": 0.28666022419929504
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.41868340969085693,
+          "initial_factor_ratio": 0.008764275349676609,
+          "after_U_factor_ratio": 0.00911020953208208
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.09134047478437424,
+          "initial_factor_ratio": 0.9097134470939636,
+          "after_U_factor_ratio": 0.9116315245628357
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07735542207956314,
+          "initial_factor_ratio": 1.0618146657943726,
+          "after_U_factor_ratio": 1.0631957054138184
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.1610053926706314,
+          "initial_factor_ratio": 0.3104318082332611,
+          "after_U_factor_ratio": 0.3129950761795044
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.37260299921035767,
+          "initial_factor_ratio": 0.015600821003317833,
+          "after_U_factor_ratio": 0.015900131314992905
+        }
+      ]
+    },
+    {
+      "source": "cal4_low_50k_seed1.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.0914517417550087,
+          "initial_factor_ratio": 0.4186599850654602,
+          "after_U_factor_ratio": 0.4194141924381256
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.101300910115242,
+          "initial_factor_ratio": 0.4938831031322479,
+          "after_U_factor_ratio": 0.49438172578811646
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.3534347116947174,
+          "initial_factor_ratio": 0.044908080250024796,
+          "after_U_factor_ratio": 0.04593491554260254
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6811967492103577,
+          "initial_factor_ratio": 0.0017454482149332762,
+          "after_U_factor_ratio": 0.0017928507877513766
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.10518868267536163,
+          "initial_factor_ratio": 0.3066479563713074,
+          "after_U_factor_ratio": 0.30690622329711914
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.11944615840911865,
+          "initial_factor_ratio": 0.49666890501976013,
+          "after_U_factor_ratio": 0.49688491225242615
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.31001102924346924,
+          "initial_factor_ratio": 0.04938585311174393,
+          "after_U_factor_ratio": 0.05012652277946472
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.8715947270393372,
+          "initial_factor_ratio": 0.0006082901381887496,
+          "after_U_factor_ratio": 0.0006552773993462324
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.10068753361701965,
+          "initial_factor_ratio": 0.7043725252151489,
+          "after_U_factor_ratio": 0.7047330737113953
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.08500322699546814,
+          "initial_factor_ratio": 0.8804395198822021,
+          "after_U_factor_ratio": 0.8804342746734619
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.22951634228229523,
+          "initial_factor_ratio": 0.10306195169687271,
+          "after_U_factor_ratio": 0.10390183329582214
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.8510838747024536,
+          "initial_factor_ratio": 0.0007679935661144555,
+          "after_U_factor_ratio": 0.0008421668317168951
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.07844827324151993,
+          "initial_factor_ratio": 0.7905288338661194,
+          "after_U_factor_ratio": 0.7907029986381531
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.08428074419498444,
+          "initial_factor_ratio": 1.0625524520874023,
+          "after_U_factor_ratio": 1.0626914501190186
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.22497239708900452,
+          "initial_factor_ratio": 0.114826999604702,
+          "after_U_factor_ratio": 0.1158732920885086
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.82683265209198,
+          "initial_factor_ratio": 0.000774335814639926,
+          "after_U_factor_ratio": 0.0008577416301704943
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.0648355484008789,
+          "initial_factor_ratio": 1.0474363565444946,
+          "after_U_factor_ratio": 1.0479243993759155
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.06274653226137161,
+          "initial_factor_ratio": 1.3317159414291382,
+          "after_U_factor_ratio": 1.3320209980010986
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.19431445002555847,
+          "initial_factor_ratio": 0.15323615074157715,
+          "after_U_factor_ratio": 0.15433825552463531
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.7398830652236938,
+          "initial_factor_ratio": 0.0012161368504166603,
+          "after_U_factor_ratio": 0.0013379979645833373
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.07775760442018509,
+          "initial_factor_ratio": 1.0485243797302246,
+          "after_U_factor_ratio": 1.0489776134490967
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.08454229682683945,
+          "initial_factor_ratio": 1.3763279914855957,
+          "after_U_factor_ratio": 1.3765983581542969
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.2128463089466095,
+          "initial_factor_ratio": 0.13738960027694702,
+          "after_U_factor_ratio": 0.1386728584766388
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6800071001052856,
+          "initial_factor_ratio": 0.0016315673710778356,
+          "after_U_factor_ratio": 0.0017865137197077274
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.08278460800647736,
+          "initial_factor_ratio": 1.00083589553833,
+          "after_U_factor_ratio": 1.0013524293899536
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.07545530050992966,
+          "initial_factor_ratio": 1.3248611688613892,
+          "after_U_factor_ratio": 1.325189232826233
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.20067903399467468,
+          "initial_factor_ratio": 0.15531893074512482,
+          "after_U_factor_ratio": 0.15656541287899017
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.6533287167549133,
+          "initial_factor_ratio": 0.002147235907614231,
+          "after_U_factor_ratio": 0.0023060955572873354
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.07576477527618408,
+          "initial_factor_ratio": 1.0894185304641724,
+          "after_U_factor_ratio": 1.0902420282363892
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.06225346401333809,
+          "initial_factor_ratio": 1.3756301403045654,
+          "after_U_factor_ratio": 1.3758772611618042
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.16479627788066864,
+          "initial_factor_ratio": 0.192226380109787,
+          "after_U_factor_ratio": 0.19317597150802612
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5712366700172424,
+          "initial_factor_ratio": 0.0024457930121570826,
+          "after_U_factor_ratio": 0.0025832154788076878
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.08994954079389572,
+          "initial_factor_ratio": 1.0816742181777954,
+          "after_U_factor_ratio": 1.0826127529144287
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.07610739022493362,
+          "initial_factor_ratio": 1.2734919786453247,
+          "after_U_factor_ratio": 1.274072289466858
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.2057914286851883,
+          "initial_factor_ratio": 0.22825540602207184,
+          "after_U_factor_ratio": 0.23012524843215942
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.5267195701599121,
+          "initial_factor_ratio": 0.003749268827959895,
+          "after_U_factor_ratio": 0.0038982341066002846
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.1116291731595993,
+          "initial_factor_ratio": 0.9950982332229614,
+          "after_U_factor_ratio": 0.9972790479660034
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.09452089667320251,
+          "initial_factor_ratio": 1.2569483518600464,
+          "after_U_factor_ratio": 1.2578874826431274
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.19740986824035645,
+          "initial_factor_ratio": 0.26934394240379333,
+          "after_U_factor_ratio": 0.271475613117218
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.4963410794734955,
+          "initial_factor_ratio": 0.006564058363437653,
+          "after_U_factor_ratio": 0.006720933131873608
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.12078768014907837,
+          "initial_factor_ratio": 0.9845304489135742,
+          "after_U_factor_ratio": 0.9863784313201904
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.08576223999261856,
+          "initial_factor_ratio": 1.273085594177246,
+          "after_U_factor_ratio": 1.274015188217163
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.2211879938840866,
+          "initial_factor_ratio": 0.27639469504356384,
+          "after_U_factor_ratio": 0.27905774116516113
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4929136335849762,
+          "initial_factor_ratio": 0.008039851672947407,
+          "after_U_factor_ratio": 0.008251107297837734
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.11530005931854248,
+          "initial_factor_ratio": 0.839760959148407,
+          "after_U_factor_ratio": 0.841224193572998
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.1274593025445938,
+          "initial_factor_ratio": 0.9770203828811646,
+          "after_U_factor_ratio": 0.9786176085472107
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.17267727851867676,
+          "initial_factor_ratio": 0.27881330251693726,
+          "after_U_factor_ratio": 0.2803506851196289
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.4563690721988678,
+          "initial_factor_ratio": 0.010937156155705452,
+          "after_U_factor_ratio": 0.011036628857254982
+        }
+      ]
+    },
+    {
+      "source": "cal4_low_50k_seed1.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.07106830924749374,
+          "initial_factor_ratio": 0.4446483254432678,
+          "after_U_factor_ratio": 0.44527146220207214
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.09020354598760605,
+          "initial_factor_ratio": 0.5231559872627258,
+          "after_U_factor_ratio": 0.5238760113716125
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.31731852889060974,
+          "initial_factor_ratio": 0.044514577835798264,
+          "after_U_factor_ratio": 0.04556236416101456
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6066679358482361,
+          "initial_factor_ratio": 0.0019128717249259353,
+          "after_U_factor_ratio": 0.001978847663849592
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.07797300070524216,
+          "initial_factor_ratio": 0.3495558202266693,
+          "after_U_factor_ratio": 0.3499775826931
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.09663515537977219,
+          "initial_factor_ratio": 0.5401933789253235,
+          "after_U_factor_ratio": 0.5405125617980957
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.25198662281036377,
+          "initial_factor_ratio": 0.049275655299425125,
+          "after_U_factor_ratio": 0.05004006624221802
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.7006821036338806,
+          "initial_factor_ratio": 0.0008916944498196244,
+          "after_U_factor_ratio": 0.0009850566275417805
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.06683200597763062,
+          "initial_factor_ratio": 0.726555347442627,
+          "after_U_factor_ratio": 0.7267063856124878
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.06867240369319916,
+          "initial_factor_ratio": 0.8659102320671082,
+          "after_U_factor_ratio": 0.8657829761505127
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.2036016285419464,
+          "initial_factor_ratio": 0.10368897020816803,
+          "after_U_factor_ratio": 0.10468485206365585
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7733736634254456,
+          "initial_factor_ratio": 0.0009672715095803142,
+          "after_U_factor_ratio": 0.0010899697663262486
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.06699904799461365,
+          "initial_factor_ratio": 0.823974609375,
+          "after_U_factor_ratio": 0.8243590593338013
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.07213601469993591,
+          "initial_factor_ratio": 1.048187494277954,
+          "after_U_factor_ratio": 1.0484182834625244
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.20375756919384003,
+          "initial_factor_ratio": 0.11351626366376877,
+          "after_U_factor_ratio": 0.11469303071498871
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.7664538621902466,
+          "initial_factor_ratio": 0.0008701295009814203,
+          "after_U_factor_ratio": 0.0009922946337610483
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.056700676679611206,
+          "initial_factor_ratio": 1.0499836206436157,
+          "after_U_factor_ratio": 1.0503095388412476
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.06150345131754875,
+          "initial_factor_ratio": 1.2949320077896118,
+          "after_U_factor_ratio": 1.294816017150879
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.17721574008464813,
+          "initial_factor_ratio": 0.1502312570810318,
+          "after_U_factor_ratio": 0.1514953225851059
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6778730154037476,
+          "initial_factor_ratio": 0.0013031659182161093,
+          "after_U_factor_ratio": 0.0014522015117108822
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.05565497651696205,
+          "initial_factor_ratio": 1.072595238685608,
+          "after_U_factor_ratio": 1.0731030702590942
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.06946707516908646,
+          "initial_factor_ratio": 1.352766513824463,
+          "after_U_factor_ratio": 1.3531242609024048
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.19816885888576508,
+          "initial_factor_ratio": 0.13475273549556732,
+          "after_U_factor_ratio": 0.13624435663223267
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6457319855690002,
+          "initial_factor_ratio": 0.0018344565760344267,
+          "after_U_factor_ratio": 0.0020406064577400684
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.06129888445138931,
+          "initial_factor_ratio": 1.0223388671875,
+          "after_U_factor_ratio": 1.0228219032287598
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06766234338283539,
+          "initial_factor_ratio": 1.3066906929016113,
+          "after_U_factor_ratio": 1.3070073127746582
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.19416774809360504,
+          "initial_factor_ratio": 0.1562349498271942,
+          "after_U_factor_ratio": 0.15803414583206177
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5688788890838623,
+          "initial_factor_ratio": 0.0022737185936421156,
+          "after_U_factor_ratio": 0.0024566948413848877
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.06101002171635628,
+          "initial_factor_ratio": 1.0806529521942139,
+          "after_U_factor_ratio": 1.0810554027557373
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.057464711368083954,
+          "initial_factor_ratio": 1.354467749595642,
+          "after_U_factor_ratio": 1.354659914970398
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.16139748692512512,
+          "initial_factor_ratio": 0.19409209489822388,
+          "after_U_factor_ratio": 0.19542312622070312
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5090044140815735,
+          "initial_factor_ratio": 0.00317606539465487,
+          "after_U_factor_ratio": 0.0033821973484009504
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.07148748636245728,
+          "initial_factor_ratio": 1.100993275642395,
+          "after_U_factor_ratio": 1.1019577980041504
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.06184062734246254,
+          "initial_factor_ratio": 1.2971361875534058,
+          "after_U_factor_ratio": 1.297418475151062
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.1791171431541443,
+          "initial_factor_ratio": 0.22532695531845093,
+          "after_U_factor_ratio": 0.22737762331962585
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4684772789478302,
+          "initial_factor_ratio": 0.004490961320698261,
+          "after_U_factor_ratio": 0.004729285836219788
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.08430838584899902,
+          "initial_factor_ratio": 1.0275793075561523,
+          "after_U_factor_ratio": 1.029518723487854
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.07841742783784866,
+          "initial_factor_ratio": 1.2885984182357788,
+          "after_U_factor_ratio": 1.2893757820129395
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.16594040393829346,
+          "initial_factor_ratio": 0.2643605172634125,
+          "after_U_factor_ratio": 0.26665547490119934
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.41115841269493103,
+          "initial_factor_ratio": 0.008302588947117329,
+          "after_U_factor_ratio": 0.008584900759160519
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.09645575284957886,
+          "initial_factor_ratio": 1.0193766355514526,
+          "after_U_factor_ratio": 1.0213063955307007
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.08645416796207428,
+          "initial_factor_ratio": 1.2961704730987549,
+          "after_U_factor_ratio": 1.2973792552947998
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.1897180676460266,
+          "initial_factor_ratio": 0.2794327139854431,
+          "after_U_factor_ratio": 0.2822776436805725
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4084640145301819,
+          "initial_factor_ratio": 0.009644855745136738,
+          "after_U_factor_ratio": 0.010009597055613995
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.0878191664814949,
+          "initial_factor_ratio": 0.901871383190155,
+          "after_U_factor_ratio": 0.9040553569793701
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.07844526320695877,
+          "initial_factor_ratio": 1.047812819480896,
+          "after_U_factor_ratio": 1.049293041229248
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.1421697437763214,
+          "initial_factor_ratio": 0.30632638931274414,
+          "after_U_factor_ratio": 0.30809253454208374
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.36823317408561707,
+          "initial_factor_ratio": 0.017149487510323524,
+          "after_U_factor_ratio": 0.017480362206697464
+        }
+      ]
+    },
+    {
+      "source": "cal4_low_50k_seed2.json",
+      "family": "ridge",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.09133924543857574,
+          "initial_factor_ratio": 0.40678539872169495,
+          "after_U_factor_ratio": 0.407491534948349
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.10337033122777939,
+          "initial_factor_ratio": 0.49070754647254944,
+          "after_U_factor_ratio": 0.49121686816215515
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.33770594000816345,
+          "initial_factor_ratio": 0.04378361254930496,
+          "after_U_factor_ratio": 0.04471181333065033
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.7234534621238708,
+          "initial_factor_ratio": 0.0016808167565613985,
+          "after_U_factor_ratio": 0.0017293980345129967
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.1103150025010109,
+          "initial_factor_ratio": 0.30383366346359253,
+          "after_U_factor_ratio": 0.3041084110736847
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.12957198917865753,
+          "initial_factor_ratio": 0.49348196387290955,
+          "after_U_factor_ratio": 0.49400794506073
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.3022022247314453,
+          "initial_factor_ratio": 0.04940313845872879,
+          "after_U_factor_ratio": 0.05006334185600281
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.900139331817627,
+          "initial_factor_ratio": 0.0006130755064077675,
+          "after_U_factor_ratio": 0.0006644876557402313
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.09379056096076965,
+          "initial_factor_ratio": 0.7034444808959961,
+          "after_U_factor_ratio": 0.7037158608436584
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.079434335231781,
+          "initial_factor_ratio": 0.8801239728927612,
+          "after_U_factor_ratio": 0.8802098631858826
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.22431112825870514,
+          "initial_factor_ratio": 0.10211951285600662,
+          "after_U_factor_ratio": 0.10292733460664749
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.8615140318870544,
+          "initial_factor_ratio": 0.0007427558302879333,
+          "after_U_factor_ratio": 0.0008154580718837678
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.09021810442209244,
+          "initial_factor_ratio": 0.7897368669509888,
+          "after_U_factor_ratio": 0.7900668978691101
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.08234939724206924,
+          "initial_factor_ratio": 1.0599613189697266,
+          "after_U_factor_ratio": 1.0600746870040894
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.2004294991493225,
+          "initial_factor_ratio": 0.11204613745212555,
+          "after_U_factor_ratio": 0.11289221793413162
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.8595953583717346,
+          "initial_factor_ratio": 0.0007221348932944238,
+          "after_U_factor_ratio": 0.0008139796555042267
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.0688890740275383,
+          "initial_factor_ratio": 1.0504913330078125,
+          "after_U_factor_ratio": 1.0509434938430786
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.061797309666872025,
+          "initial_factor_ratio": 1.3341352939605713,
+          "after_U_factor_ratio": 1.3340860605239868
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.2087760716676712,
+          "initial_factor_ratio": 0.14958655834197998,
+          "after_U_factor_ratio": 0.15088024735450745
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.7227317094802856,
+          "initial_factor_ratio": 0.0012264567194506526,
+          "after_U_factor_ratio": 0.0013410779647529125
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.07147560268640518,
+          "initial_factor_ratio": 1.0565273761749268,
+          "after_U_factor_ratio": 1.0570787191390991
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.0807090774178505,
+          "initial_factor_ratio": 1.383845329284668,
+          "after_U_factor_ratio": 1.3842315673828125
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.21524831652641296,
+          "initial_factor_ratio": 0.13462331891059875,
+          "after_U_factor_ratio": 0.13604027032852173
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.7026383876800537,
+          "initial_factor_ratio": 0.0016261166892945766,
+          "after_U_factor_ratio": 0.0017881932435557246
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.08384956419467926,
+          "initial_factor_ratio": 1.0141109228134155,
+          "after_U_factor_ratio": 1.0148165225982666
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.07080121338367462,
+          "initial_factor_ratio": 1.3456393480300903,
+          "after_U_factor_ratio": 1.345876932144165
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.2082723081111908,
+          "initial_factor_ratio": 0.1543571650981903,
+          "after_U_factor_ratio": 0.15590593218803406
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.6324107050895691,
+          "initial_factor_ratio": 0.002258139429613948,
+          "after_U_factor_ratio": 0.002409035339951515
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.0739293247461319,
+          "initial_factor_ratio": 1.1034971475601196,
+          "after_U_factor_ratio": 1.1043174266815186
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.059141919016838074,
+          "initial_factor_ratio": 1.38998544216156,
+          "after_U_factor_ratio": 1.3902060985565186
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.1757107973098755,
+          "initial_factor_ratio": 0.19190813601016998,
+          "after_U_factor_ratio": 0.19299334287643433
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.6017743349075317,
+          "initial_factor_ratio": 0.002438589232042432,
+          "after_U_factor_ratio": 0.0025782152079045773
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.10029517114162445,
+          "initial_factor_ratio": 1.104244351387024,
+          "after_U_factor_ratio": 1.1054829359054565
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.07492910325527191,
+          "initial_factor_ratio": 1.2951667308807373,
+          "after_U_factor_ratio": 1.295624852180481
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.20459508895874023,
+          "initial_factor_ratio": 0.2296970933675766,
+          "after_U_factor_ratio": 0.23165366053581238
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.5267609357833862,
+          "initial_factor_ratio": 0.003931290470063686,
+          "after_U_factor_ratio": 0.0040741958655416965
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.11123931407928467,
+          "initial_factor_ratio": 1.0110552310943604,
+          "after_U_factor_ratio": 1.0126441717147827
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.08262402564287186,
+          "initial_factor_ratio": 1.2662041187286377,
+          "after_U_factor_ratio": 1.2671290636062622
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.19579680263996124,
+          "initial_factor_ratio": 0.27240806818008423,
+          "after_U_factor_ratio": 0.27457791566848755
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.502345860004425,
+          "initial_factor_ratio": 0.00650232657790184,
+          "after_U_factor_ratio": 0.006657310761511326
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.1285841464996338,
+          "initial_factor_ratio": 1.0025473833084106,
+          "after_U_factor_ratio": 1.0041793584823608
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.0970393717288971,
+          "initial_factor_ratio": 1.290479302406311,
+          "after_U_factor_ratio": 1.2916123867034912
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.19184701144695282,
+          "initial_factor_ratio": 0.2815530300140381,
+          "after_U_factor_ratio": 0.2838335633277893
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.49680665135383606,
+          "initial_factor_ratio": 0.007757759653031826,
+          "after_U_factor_ratio": 0.00799714494496584
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.13557565212249756,
+          "initial_factor_ratio": 0.8629805445671082,
+          "after_U_factor_ratio": 0.8646320700645447
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.11139924824237823,
+          "initial_factor_ratio": 1.0055416822433472,
+          "after_U_factor_ratio": 1.0067209005355835
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.16300499439239502,
+          "initial_factor_ratio": 0.2878239154815674,
+          "after_U_factor_ratio": 0.28950411081314087
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.45743075013160706,
+          "initial_factor_ratio": 0.010106156580150127,
+          "after_U_factor_ratio": 0.010214724577963352
+        }
+      ]
+    },
+    {
+      "source": "cal4_low_50k_seed2.json",
+      "family": "shrink",
+      "max_nll_difference": 0.0,
+      "metrics": [
+        {
+          "projection": 0,
+          "relative_weight_change": 0.07148377597332001,
+          "initial_factor_ratio": 0.4371189475059509,
+          "after_U_factor_ratio": 0.4378025233745575
+        },
+        {
+          "projection": 1,
+          "relative_weight_change": 0.08466251194477081,
+          "initial_factor_ratio": 0.5176754593849182,
+          "after_U_factor_ratio": 0.5181598663330078
+        },
+        {
+          "projection": 2,
+          "relative_weight_change": 0.2658553421497345,
+          "initial_factor_ratio": 0.0438302643597126,
+          "after_U_factor_ratio": 0.044566161930561066
+        },
+        {
+          "projection": 3,
+          "relative_weight_change": 0.6072258949279785,
+          "initial_factor_ratio": 0.0018512129317969084,
+          "after_U_factor_ratio": 0.0019137546187266707
+        },
+        {
+          "projection": 4,
+          "relative_weight_change": 0.08315961807966232,
+          "initial_factor_ratio": 0.3474004566669464,
+          "after_U_factor_ratio": 0.3477843999862671
+        },
+        {
+          "projection": 5,
+          "relative_weight_change": 0.09929117560386658,
+          "initial_factor_ratio": 0.538674533367157,
+          "after_U_factor_ratio": 0.5391649007797241
+        },
+        {
+          "projection": 6,
+          "relative_weight_change": 0.26483210921287537,
+          "initial_factor_ratio": 0.04945220425724983,
+          "after_U_factor_ratio": 0.05020697042346001
+        },
+        {
+          "projection": 7,
+          "relative_weight_change": 0.7188371419906616,
+          "initial_factor_ratio": 0.0008807308040559292,
+          "after_U_factor_ratio": 0.0009798320243135095
+        },
+        {
+          "projection": 8,
+          "relative_weight_change": 0.07127905637025833,
+          "initial_factor_ratio": 0.7266907691955566,
+          "after_U_factor_ratio": 0.7267979383468628
+        },
+        {
+          "projection": 9,
+          "relative_weight_change": 0.07320144772529602,
+          "initial_factor_ratio": 0.8675145506858826,
+          "after_U_factor_ratio": 0.8675440549850464
+        },
+        {
+          "projection": 10,
+          "relative_weight_change": 0.2021743208169937,
+          "initial_factor_ratio": 0.10322821140289307,
+          "after_U_factor_ratio": 0.10420653223991394
+        },
+        {
+          "projection": 11,
+          "relative_weight_change": 0.7466712594032288,
+          "initial_factor_ratio": 0.0009536727447994053,
+          "after_U_factor_ratio": 0.0010662443237379193
+        },
+        {
+          "projection": 12,
+          "relative_weight_change": 0.06827656924724579,
+          "initial_factor_ratio": 0.8224974274635315,
+          "after_U_factor_ratio": 0.8224737644195557
+        },
+        {
+          "projection": 13,
+          "relative_weight_change": 0.07569558918476105,
+          "initial_factor_ratio": 1.0477896928787231,
+          "after_U_factor_ratio": 1.0480855703353882
+        },
+        {
+          "projection": 14,
+          "relative_weight_change": 0.19443286955356598,
+          "initial_factor_ratio": 0.11166095733642578,
+          "after_U_factor_ratio": 0.11272549629211426
+        },
+        {
+          "projection": 15,
+          "relative_weight_change": 0.771861732006073,
+          "initial_factor_ratio": 0.000806810799986124,
+          "after_U_factor_ratio": 0.0009249537833966315
+        },
+        {
+          "projection": 16,
+          "relative_weight_change": 0.05547843873500824,
+          "initial_factor_ratio": 1.0524866580963135,
+          "after_U_factor_ratio": 1.0527485609054565
+        },
+        {
+          "projection": 17,
+          "relative_weight_change": 0.0640380010008812,
+          "initial_factor_ratio": 1.2980962991714478,
+          "after_U_factor_ratio": 1.2978851795196533
+        },
+        {
+          "projection": 18,
+          "relative_weight_change": 0.17867764830589294,
+          "initial_factor_ratio": 0.1471593976020813,
+          "after_U_factor_ratio": 0.14850230515003204
+        },
+        {
+          "projection": 19,
+          "relative_weight_change": 0.6766930222511292,
+          "initial_factor_ratio": 0.0012975784484297037,
+          "after_U_factor_ratio": 0.0014504489954560995
+        },
+        {
+          "projection": 20,
+          "relative_weight_change": 0.054289668798446655,
+          "initial_factor_ratio": 1.0815927982330322,
+          "after_U_factor_ratio": 1.0818979740142822
+        },
+        {
+          "projection": 21,
+          "relative_weight_change": 0.06999143213033676,
+          "initial_factor_ratio": 1.360425591468811,
+          "after_U_factor_ratio": 1.3607758283615112
+        },
+        {
+          "projection": 22,
+          "relative_weight_change": 0.20012573897838593,
+          "initial_factor_ratio": 0.13279840350151062,
+          "after_U_factor_ratio": 0.13433410227298737
+        },
+        {
+          "projection": 23,
+          "relative_weight_change": 0.6526424288749695,
+          "initial_factor_ratio": 0.0018195542506873608,
+          "after_U_factor_ratio": 0.0020254715345799923
+        },
+        {
+          "projection": 24,
+          "relative_weight_change": 0.06574425846338272,
+          "initial_factor_ratio": 1.0329989194869995,
+          "after_U_factor_ratio": 1.0335615873336792
+        },
+        {
+          "projection": 25,
+          "relative_weight_change": 0.06909777224063873,
+          "initial_factor_ratio": 1.3241413831710815,
+          "after_U_factor_ratio": 1.3244860172271729
+        },
+        {
+          "projection": 26,
+          "relative_weight_change": 0.19501148164272308,
+          "initial_factor_ratio": 0.15573163330554962,
+          "after_U_factor_ratio": 0.15748104453086853
+        },
+        {
+          "projection": 27,
+          "relative_weight_change": 0.5632203817367554,
+          "initial_factor_ratio": 0.002404390834271908,
+          "after_U_factor_ratio": 0.002597764367237687
+        },
+        {
+          "projection": 28,
+          "relative_weight_change": 0.062156178057193756,
+          "initial_factor_ratio": 1.091551423072815,
+          "after_U_factor_ratio": 1.0921612977981567
+        },
+        {
+          "projection": 29,
+          "relative_weight_change": 0.05851763114333153,
+          "initial_factor_ratio": 1.3670822381973267,
+          "after_U_factor_ratio": 1.3671045303344727
+        },
+        {
+          "projection": 30,
+          "relative_weight_change": 0.16493259370326996,
+          "initial_factor_ratio": 0.19401228427886963,
+          "after_U_factor_ratio": 0.19550634920597076
+        },
+        {
+          "projection": 31,
+          "relative_weight_change": 0.5225906372070312,
+          "initial_factor_ratio": 0.0031463492196053267,
+          "after_U_factor_ratio": 0.0033648042008280754
+        },
+        {
+          "projection": 32,
+          "relative_weight_change": 0.0751824676990509,
+          "initial_factor_ratio": 1.1164631843566895,
+          "after_U_factor_ratio": 1.1175388097763062
+        },
+        {
+          "projection": 33,
+          "relative_weight_change": 0.06611916422843933,
+          "initial_factor_ratio": 1.3130508661270142,
+          "after_U_factor_ratio": 1.3134934902191162
+        },
+        {
+          "projection": 34,
+          "relative_weight_change": 0.17263983190059662,
+          "initial_factor_ratio": 0.22671829164028168,
+          "after_U_factor_ratio": 0.2284897267818451
+        },
+        {
+          "projection": 35,
+          "relative_weight_change": 0.4662341773509979,
+          "initial_factor_ratio": 0.00471754465252161,
+          "after_U_factor_ratio": 0.0049608079716563225
+        },
+        {
+          "projection": 36,
+          "relative_weight_change": 0.08363160490989685,
+          "initial_factor_ratio": 1.0425779819488525,
+          "after_U_factor_ratio": 1.044211983680725
+        },
+        {
+          "projection": 37,
+          "relative_weight_change": 0.07302738726139069,
+          "initial_factor_ratio": 1.2938992977142334,
+          "after_U_factor_ratio": 1.294791340827942
+        },
+        {
+          "projection": 38,
+          "relative_weight_change": 0.1765035092830658,
+          "initial_factor_ratio": 0.2657028138637543,
+          "after_U_factor_ratio": 0.26800569891929626
+        },
+        {
+          "projection": 39,
+          "relative_weight_change": 0.395311176776886,
+          "initial_factor_ratio": 0.008045297116041183,
+          "after_U_factor_ratio": 0.008300935849547386
+        },
+        {
+          "projection": 40,
+          "relative_weight_change": 0.0942639708518982,
+          "initial_factor_ratio": 1.0329101085662842,
+          "after_U_factor_ratio": 1.0347262620925903
+        },
+        {
+          "projection": 41,
+          "relative_weight_change": 0.0913960412144661,
+          "initial_factor_ratio": 1.3012394905090332,
+          "after_U_factor_ratio": 1.302567958831787
+        },
+        {
+          "projection": 42,
+          "relative_weight_change": 0.17392531037330627,
+          "initial_factor_ratio": 0.2822156846523285,
+          "after_U_factor_ratio": 0.28491851687431335
+        },
+        {
+          "projection": 43,
+          "relative_weight_change": 0.4106162190437317,
+          "initial_factor_ratio": 0.009035462513566017,
+          "after_U_factor_ratio": 0.0093698063865304
+        },
+        {
+          "projection": 44,
+          "relative_weight_change": 0.09602975100278854,
+          "initial_factor_ratio": 0.9118551015853882,
+          "after_U_factor_ratio": 0.9141244292259216
+        },
+        {
+          "projection": 45,
+          "relative_weight_change": 0.0868678018450737,
+          "initial_factor_ratio": 1.057144284248352,
+          "after_U_factor_ratio": 1.0588419437408447
+        },
+        {
+          "projection": 46,
+          "relative_weight_change": 0.14770299196243286,
+          "initial_factor_ratio": 0.30952104926109314,
+          "after_U_factor_ratio": 0.3116884231567383
+        },
+        {
+          "projection": 47,
+          "relative_weight_change": 0.3938564360141754,
+          "initial_factor_ratio": 0.014718195423483849,
+          "after_U_factor_ratio": 0.015032393857836723
+        }
+      ]
+    }
+  ]
+}

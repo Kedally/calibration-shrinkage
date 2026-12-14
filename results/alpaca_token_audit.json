@@ -1,0 +1,152 @@
+{
+  "tokenizer_revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+  "max_length": 512,
+  "truncation_side": "right",
+  "mask_audit": {
+    "labels_equals_input_ids": true,
+    "masked_prompt_tokens": 0,
+    "padding": "none; microbatch1",
+    "causal_shift": "first label excluded by causal LM; counts exclude index0",
+    "definition": "response tokens identified by offset overlap with output text; boundary-crossing tokens counted as response",
+    "eos": "final explicit EOS kept iff full sequence fits"
+  },
+  "groups": {
+    "all": {
+      "samples": 51760,
+      "truncated": {
+        "count": 1222,
+        "percent": 2.3608964451313756
+      },
+      "answer_truncated": {
+        "count": 1208,
+        "percent": 2.3338485316846986
+      },
+      "no_answer_targets": {
+        "count": 6,
+        "percent": 0.011591962905718702
+      },
+      "empty_original_answer": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "eos_retained": {
+        "count": 50538,
+        "percent": 97.63910355486863
+      },
+      "answer_tokens": 7574211,
+      "retained_answer_tokens": 7470064,
+      "prompt_target_tokens": 2633800,
+      "target_tokens": 10154402,
+      "boundary_crossing": 0,
+      "prompt_share_of_loss_targets_percent": 25.937519511242513,
+      "answer_retention_percent": 98.62497889219088,
+      "no_answer_example_indices": [
+        1398,
+        6414,
+        18203,
+        21128,
+        38067,
+        43584
+      ]
+    },
+    "128": {
+      "samples": 128,
+      "truncated": {
+        "count": 1,
+        "percent": 0.78125
+      },
+      "answer_truncated": {
+        "count": 1,
+        "percent": 0.78125
+      },
+      "no_answer_targets": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "empty_original_answer": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "eos_retained": {
+        "count": 127,
+        "percent": 99.21875
+      },
+      "answer_tokens": 19623,
+      "retained_answer_tokens": 17403,
+      "prompt_target_tokens": 6523,
+      "target_tokens": 24053,
+      "boundary_crossing": 0,
+      "prompt_share_of_loss_targets_percent": 27.119278260508043,
+      "answer_retention_percent": 88.68674514600214,
+      "no_answer_example_indices": []
+    },
+    "512": {
+      "samples": 512,
+      "truncated": {
+        "count": 5,
+        "percent": 0.9765625
+      },
+      "answer_truncated": {
+        "count": 5,
+        "percent": 0.9765625
+      },
+      "no_answer_targets": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "empty_original_answer": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "eos_retained": {
+        "count": 507,
+        "percent": 99.0234375
+      },
+      "answer_tokens": 74919,
+      "retained_answer_tokens": 72546,
+      "prompt_target_tokens": 25728,
+      "target_tokens": 98781,
+      "boundary_crossing": 0,
+      "prompt_share_of_loss_targets_percent": 26.045494578916998,
+      "answer_retention_percent": 96.83257918552036,
+      "no_answer_example_indices": []
+    },
+    "50000": {
+      "samples": 50000,
+      "truncated": {
+        "count": 1178,
+        "percent": 2.356
+      },
+      "answer_truncated": {
+        "count": 1164,
+        "percent": 2.328
+      },
+      "no_answer_targets": {
+        "count": 5,
+        "percent": 0.01
+      },
+      "empty_original_answer": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "eos_retained": {
+        "count": 48822,
+        "percent": 97.644
+      },
+      "answer_tokens": 7319294,
+      "retained_answer_tokens": 7219938,
+      "prompt_target_tokens": 2544518,
+      "target_tokens": 9813278,
+      "boundary_crossing": 0,
+      "prompt_share_of_loss_targets_percent": 25.92933778091276,
+      "answer_retention_percent": 98.64254667185114,
+      "no_answer_example_indices": [
+        6414,
+        1398,
+        21128,
+        38067,
+        43584
+      ]
+    }
+  }
+}

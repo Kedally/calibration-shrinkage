@@ -1,0 +1,21 @@
+# Downloaded inputs and environments
+data/
+work/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.bin
+*.safetensors
+*.resume_manifest.json
+*.log
+*.tmp
+archive/
+.env
+.env.*
+!.env.example
+CLEANUP_MANIFEST.json
+FINAL_ARTIFACT_MANIFEST.json
+final_report_validation.json

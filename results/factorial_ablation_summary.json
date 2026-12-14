@@ -1,0 +1,58 @@
+{
+  "scope": "Exploratory pre-recovery validation analysis; geometric mean PPL across three calibration seeds; no significance claim",
+  "sources": [
+    "factorial_cal16_first.json",
+    "factorial_cal4_20261124_233824.json",
+    "factorial_cal64_20261124_233824.json"
+  ],
+  "comparisons": [
+    {
+      "calibration_sequences": 16,
+      "epsilon": 0.0001,
+      "ridge_ppl": 68.39253729420453,
+      "shrink_ppl": 65.74692498699038,
+      "shrink_relative_ppl_change_percent": -3.8682762942885196,
+      "shrink_wins": 3
+    },
+    {
+      "calibration_sequences": 16,
+      "epsilon": 0.3,
+      "ridge_ppl": 66.07587212760595,
+      "shrink_ppl": 66.20605409709918,
+      "shrink_relative_ppl_change_percent": 0.1970189197682215,
+      "shrink_wins": 0
+    },
+    {
+      "calibration_sequences": 4,
+      "epsilon": 0.0001,
+      "ridge_ppl": 88.25144994097249,
+      "shrink_ppl": 74.69873899402727,
+      "shrink_relative_ppl_change_percent": -15.356927230102213,
+      "shrink_wins": 3
+    },
+    {
+      "calibration_sequences": 4,
+      "epsilon": 0.3,
+      "ridge_ppl": 75.28395640540528,
+      "shrink_ppl": 72.43356234562457,
+      "shrink_relative_ppl_change_percent": -3.7861905721735645,
+      "shrink_wins": 3
+    },
+    {
+      "calibration_sequences": 64,
+      "epsilon": 0.0001,
+      "ridge_ppl": 62.356631667351884,
+      "shrink_ppl": 62.26723306639876,
+      "shrink_relative_ppl_change_percent": -0.14336662927855182,
+      "shrink_wins": 2
+    },
+    {
+      "calibration_sequences": 64,
+      "epsilon": 0.3,
+      "ridge_ppl": 62.62597035273391,
+      "shrink_ppl": 63.47001407314342,
+      "shrink_relative_ppl_change_percent": 1.3477535208724412,
+      "shrink_wins": 0
+    }
+  ]
+}

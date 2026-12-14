@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.48.3",
+    "datasets": "3.2.0",
+    "numpy": "2.2.2",
+    "matplotlib": "3.11.2",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2"
+  }
+}
